@@ -9,5 +9,5 @@ Many free video editors don't provide a way to show the audio waveform, but Open
 2. For the upper one, right-click and select Properties.
 3. Scroll down and right-click Waveform and select Yes
 4. Just above that, change Wave color if you want to
-5. Select the lower track and scroll down in its properties and check that Waveform is set to "No"
+5. Select the lower track and scroll down in its properties and check that Waveform is set to "No "
 6. Right-click the lower track and select Volume->Entire clip->Level 0%
