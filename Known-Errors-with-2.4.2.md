@@ -1,4 +1,4 @@
-The following errors have been collected anonymously from OpenShot 2.4.2 error tracking, and sorted from highest frequency to lowest frequency. Any errors which are already fixed, contain the text [FIXED].
+The following errors have been collected anonymously from OpenShot 2.4.2 error tracking, and sorted from highest frequency to lowest frequency. Any errors which are already fixed, contain the text [FIXED]. NOTE: Some of these errors are related, since they represent different parts of the same error stack.
 
 ## Python Errors (openshot-qt)
 ```
