@@ -1,0 +1,1 @@
+![](http://tipsonubuntu.com/wp-content/uploads/2016/08/openshot-logo.jpg)
