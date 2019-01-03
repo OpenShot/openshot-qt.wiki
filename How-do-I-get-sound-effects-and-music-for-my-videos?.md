@@ -1,4 +1,4 @@
- Are you struggling to find music or sound effects? , then you have come to the right place.
+ Are you struggling to find music or sound effects? , then you have come to the right place. We don't offer music or sound effects in Openshot yet but we can recommend some websites that might be able to help you.
 
 Sound effects help your film a lot it. Just imagine what your favourite movie would sound like without sound effects. Now the best place to find sound effects would be[ freesound.org](https://freesound.org/) Freesound is an online collaborative sound database where people with diverse interests share recorded sound samples under Creative Commons licenses. Freesound has a wide range of sounds and is perfect for editors. Before using any of the sounds on their website you should read their [FAQ on licences](https://freesound.org/help/faq/#licenses).
 
