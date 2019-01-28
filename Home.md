@@ -1,3 +1,3 @@
-Welcome to the openshot-qt wiki!
+Welcome to the official **OpenShot Video Editor** wiki! 
 
-Here you could find Faq's, Help online, .... for getting a great experience with the new generation of OpenShot Video Editor. Have so much fun that we have had to design it.
+This **wiki** is a collection of articles, FAQs, and documentation for OpenShot. This is very much a work-in-progress, so feel free to join our project and collaborate with us!
