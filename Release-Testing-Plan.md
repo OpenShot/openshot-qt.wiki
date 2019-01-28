@@ -1,4 +1,4 @@
-The following interactions and verifications should be done on OpenShot Video Editor before each release. They should also be done on all supported operating systems (Linux, Mac, and Windows). This list of tests is designed to verify the basic features and behavior of OpenShot, and to ensure no major regressions have happened during a release cycle. Once all these tests have passed, we are **go for launch**! :rocket: 
+The following tests and checks should be done on OpenShot Video Editor before each release. They should also be done on all supported operating systems (Linux, Mac, and Windows). This list of tests is designed to verify the basic features and behavior of OpenShot, and to ensure no major regressions have happened during a release cycle. Once all these tests have passed, we are **go for launch**! :rocket: 
 
 ## Files
    - [ ] Drag and drop on Project Files (video, image, audio)
