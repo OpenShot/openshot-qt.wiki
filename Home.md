@@ -4,9 +4,5 @@ This **wiki** is a collection of articles, FAQs, and documentation for OpenShot.
 
 # Table of Contents
 1. [Release Testing Plan](Release-Testing-Plan)
-2. [Example2](#example2)
-3. [Third Example](#third-example)
+2. [Issue Management and Workflow](Issue-Management)
 
-## Example
-## Example2
-## Third Example
