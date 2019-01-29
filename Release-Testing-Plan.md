@@ -1,4 +1,4 @@
-The following tests and checks should be done on OpenShot Video Editor before each release. They should also be done on all supported operating systems (Linux, Mac, and Windows). This list of tests is designed to verify the basic features and behavior of OpenShot, and to ensure no major regressions have happened during a release cycle. 
+The following tests and checks should be done on OpenShot Video Editor before each release. They should also be done on all supported operating systems (Linux, Mac, and Windows). This list of tests is designed to verify the basic features and behavior of OpenShot, and to ensure no major regressions have happened during a release cycle. Please download and use the following [Media Test Files](https://s3.amazonaws.com/releases.openshot.org/testing/openshot-testing.zip).
 
 Once all these tests have passed, we are **go for launch**! :rocket: 
 
