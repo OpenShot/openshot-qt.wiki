@@ -1,6 +1,6 @@
-Welcome to the official **OpenShot Video Editor** wiki! 
+# Welcome to the official **OpenShot Video Editor** wiki! 
 
-This **wiki** is a collection of articles, FAQs, and documentation for OpenShot. This is very much a work-in-progress, so feel free to join our project and collaborate with us!
+In the interest of fostering an open and welcoming environment, we as contributors and maintainers pledge to making participation in our project and our community a harassment-free experience for everyone, regardless of age, body size, disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
 # Table of Contents
 1. [Code of Conduct](Code-of-Conduct)
