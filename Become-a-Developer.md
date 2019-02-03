@@ -121,7 +121,7 @@ If OpenShot launches at this point, congratulations, you now have a working loca
 which is running off your local source code! Try making some changes to the source code and re-launch
 OpenShot... you should now see your changes!
 
-## Congratulations!
+## Congratulations Developer!
 You have successfully compiled and launched OpenShot Video Editor! Now it's time to introduce yourself, so please shoot me an email at jonathan@openshot.org! You are also invited to join our Zulip chat room (similar to Slack but open-source), where we discuss the project daily with many of our contributors and developers. I can send you an invite if you are interested.
 
 ## Fix Your First Bug
