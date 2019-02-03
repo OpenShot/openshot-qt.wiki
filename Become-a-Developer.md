@@ -84,7 +84,7 @@ Here are the commands to build and install it:
 Essentially, we are switching to the libopenshot-audio/build folder, and running `cmake ../` on the parent
 folder, which finds dependencies and creates all the needed Makefiles used to compile this library. Then
 `make install` uses those Makefiles to compile, and install this library. This should result in files being
-installed to your **/usr/local/ **folder.
+installed to your **/usr/local/** folder.
 
 ## libopenshot (Build Instructions)
 This library is required for video decoding, encoding, animation, and just about everything else. It does all
