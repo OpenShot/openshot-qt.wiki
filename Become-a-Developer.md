@@ -122,7 +122,7 @@ which is running off your local source code! Try making some changes to the sour
 OpenShot... you should now see your changes!
 
 ## Congratulations Developer!
-You have successfully compiled and launched OpenShot Video Editor! Now it's time to introduce yourself, so please shoot me an email at jonathan@openshot.org! You are also invited to join our Zulip chat room (similar to Slack but open-source), where we discuss the project daily with many of our contributors and developers. I can send you an invite if you are interested.
+You have successfully compiled and launched OpenShot Video Editor! Now it's time to introduce yourself, so please shoot me an email at hello@openshot.org! You are also invited to join our Zulip chat room (similar to Slack but open-source), where we discuss the project daily with many of our contributors and developers. I can send you an invite if you are interested.
 
 ## Your First Bug Fix
 You can browse bug reports at https://github.com/OpenShot/openshot-qt/issues. Easy and well-understood bugs are marked with the **Help Wanted** label on GitHub. If you aren't sure what to work on, feel free to email me at jonathan@openshot.org.
