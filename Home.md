@@ -6,5 +6,6 @@ In the interest of fostering an open and welcoming environment, we as contributo
 1. Community
    1. [Code of Conduct](Code-of-Conduct)
    1. [Issue Management and Workflow](Issue-Management)
+   1. [Become a Developer](Become-a-Developer)
 1. Product
    1. [Release Testing Plan](Release-Testing-Plan)
