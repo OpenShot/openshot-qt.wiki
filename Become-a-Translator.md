@@ -1,7 +1,7 @@
 If you are a non-English native speaking user of OpenShot and want to help localize and translate OpenShot for your native language, you have come to the right place! In fact, contributing translations for OpenShot is one of the easiest ways to contribute, and only requires a little bit of patience and a web browser.
 
 ***
-Please do not use any automated translation systems (such as Google Translate).
+Please do **not** use any automated translation systems (such as Google Translate).
 ***
 
 ## Getting Started with LaunchPad
