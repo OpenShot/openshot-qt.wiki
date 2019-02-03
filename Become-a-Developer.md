@@ -129,8 +129,7 @@ You can browse bug reports at https://github.com/OpenShot/openshot-qt/issues. Ea
 
 ## Share your Changes
 Once you have fixed a bug or added an amazing new feature, be sure to share it with the OpenShot team,
-and ideally, we can merge this into our main source code branch. The easiest way to share your changes
-is by creating a fork of our repo, pushing your changes back to GitHub, and creating a
+and ideally, we can merge this into our main source code (i.e. our `develop` branch). The easiest way to share your changes is by creating a fork of our repo, pushing your changes back to GitHub, and creating a
 [Pull Request](https://help.github.com/articles/proposing-changes-to-your-work-with-pull-requests/).
 A Pull Request lets the OpenShot team know you have changes ready to be merged, and we can review things,
-give feedback, and hopefully merge your changes into the main branch.
+give feedback, and hopefully merge in your changes.
