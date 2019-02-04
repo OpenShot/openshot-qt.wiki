@@ -151,7 +151,7 @@ It's time to put on the "marketing" hat and adapt our changelogs into a beautifu
 
 - [ ] 12.1 - Create demo video (optional but highly desirable)
 - [ ] 12.2 - New blog post (with screenshots if needed)
-- [ ] 12.3 - Do not publish the blog post yet
+- [ ] 12.3 - Do **not** publish the blog post yet (this happens at a later point)
 
 ## 13. Website Release
 Login to the openshot.org admin page (URL not displayed here), and create a new `Release` record. Enter the new version number, the current date, and the URL to the announcement blog post. This will update the current version on our website, will make out download page link to the new installers, and will notify all running clients a new update is available (on launch of OpenShot). After this is done, we have officially released OpenShot!
