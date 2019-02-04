@@ -146,10 +146,9 @@ Now that we have verified the daily PPA has updated (and correctly versioned) pa
 ## 11. Create Pull Request (back to develop)
 We now need to merge our `master` branch back into our `develop` branch, so our develop branch can also contain all the final changes from our release. 
 
-- [ ] 8.1 - Create PR (develop <= master) for each repo
-- [ ] 8.2 - Merge them in order (libopenshot-audio, libopenshot, and openshot-qt)
-- [ ] 8.3 - Verify all builds succeed
-- [ ] 8.4 - Verify all builds are uploaded to the correct GitHub release page
+- [ ] 11.1 - Create PR (develop <= master) for each repo
+- [ ] 11.2 - Merge them in order (libopenshot-audio, libopenshot, and openshot-qt)
+- [ ] 11.3 - Verify all builds succeed
 
 We also need to bump the development version number, so users running the daily build will have a different version number than our release. Run the following commands for the openshot-qt Git repo:
 
