@@ -60,3 +60,23 @@ This will create and push a release branch to GitHub for each of these OpenShot 
 - [ ] Verify version numbers updated
 - [ ] Verify build servers succeeded
 - [ ] Verify release-candidate installers appeared on website
+
+## Call for Testing
+It's time for some serious testing! Share the links to our new release candidates with the community (primarily Zulip), in hopes that a few people will help test them out. We have an easy-to-follow [testing plan](Release-Testing-Plan), with test media files available to make this testing process as consistent as possible. Successful tests should be verified on all 3 OSes before continuing. New release candidate commits will likely be needed for fixing bugs and continuing to update translations. Repeat these steps until all testing plans are successful on all OSes.
+
+- [ ] Notify community (on Zulip) of release candidates
+- [ ] Run **testing plan** successfully on all 3 OSes (Linux, Mac, and Windows)
+- [ ] Fix any bugs in release branch (and repeat these steps again)
+
+## Tag Release
+Now that we have verified our release candidate has successfully passed our testing plan on all 3 OSes, it is time for the **moment of truth**! Tag the final commit in the `release` branch with the following pattern: v[VERSION], and push the `release` branch to GitHub again. Run the following commands for each Git repo folder:
+
+```
+cd [GIT REPO FOLDER]
+git tag v[MAJOR-MINOR-PATCH]
+git push origin --tags
+```
+
+- [ ] Tag each Git repo with the version number (for example: v2.0.0)
+- [ ] Push tags to GitHub
+- [ ] Verify all tags appear on GitHub
