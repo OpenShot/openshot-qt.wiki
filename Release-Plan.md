@@ -144,7 +144,23 @@ Now that we have verified the daily PPA has updated (and correctly versioned) pa
 - [ ] 10.1 - [Copy packages](https://code.launchpad.net/~openshot.developers/+archive/ubuntu/libopenshot-daily/+copy-packages) from daily PPA to stable PPA
 
 ## 11. Create Pull Request (back to develop)
-Coming soon...
+We now need to merge our `master` branch back into our `develop` branch, so our develop branch can also contain all the final changes from our release. 
+
+- [ ] 8.1 - Create PR (develop <= master) for each repo
+- [ ] 8.2 - Merge them in order (libopenshot-audio, libopenshot, and openshot-qt)
+- [ ] 8.3 - Verify all builds succeed
+- [ ] 8.4 - Verify all builds are uploaded to the correct GitHub release page
+
+We also need to bump the development version number, so users running the daily build will have a different version number than our release. Run the following commands for the openshot-qt Git repo:
+
+```
+cd openshot-qt
+git checkout develop
+git pull
+git checkout -b update-version
+nano src/classes/info.py (append '-dev' to version number for openshot-qt)  OR
+git push
+```
 
 ## 12. Write Blog Post
 It's time to put on the "marketing" hat and adapt our changelogs into a beautiful, readable, and enjoyable promotion of the latest OpenShot features, bug fixes, and improvements. This is also a great opportunity to encourage community engagement with our project, meet new volunteers, find new translators, and generate donations to help fund OpenShot infrastructure costs.
@@ -165,5 +181,5 @@ Now let's publish our blog post and let the world know about our latest release!
 
 - [ ] 14.1 - New Patreon post (linking to download page)
 - [ ] 14.2 - Publish blog post
-- [ ] 14.3 - Post Facebook, Twitter, Linux subreddit, and other social media accounts (link to blog post)
+- [ ] 14.3 - Post Facebook, Twitter, Linux subreddit, and social media accounts (link to blog post)
 - [ ] 14.4 - Respond to comments and observe if users are able to successfully run the new release
