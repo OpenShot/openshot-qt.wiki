@@ -116,3 +116,10 @@ Coming soon...
 
 ## 13. Announce Release
 Coming soon...
+
+- [ ] 13.1 - Create demo video (optional but highly desirable)
+- [ ] 13.2 - New Patreon post (linking to download page)
+- [ ] 13.3 - New blog post (with screenshots if needed)
+- [ ] 13.4 - Adapt blog post formatting for Kickstarter post (optional but I still enjoy sending updates)
+- [ ] 13.5 - Facebook, Twitter, Linux subreddit, and other social media posts (link to blog post)
+- [ ] 13.6 - Respond to comments and observe if users are able to successfully run the new release
