@@ -103,10 +103,43 @@ Once our `release` branches have been tagged correctly (and pushed to GitHub), i
 - [ ] 8.4 - Verify all builds are uploaded to the correct GitHub release page
 
 ## 9. Debian Packaging (for Daily PPA)
-Coming soon...
+Our daily and stable PPA (used for distributing OpenShot for Debian-based Linux distros) needs to be updated for each new release. Run the following commands to update the Debian packaging.
+
+```
+git clone git+ssh://jonoomph@git.launchpad.net/openshot-packaging
+cd openshot-packaging
+
+# Libopenshot-audio Packaging
+cd libopenshot-audio/debian
+dch -i          # Add a new revision at the top of the Debian changelog file
+nano control    # Update version, SO, and Replaces sections
+git mv libopenshot-audio[OLD-SO].install libopenshot-audio[NEW-SO].install
+git commit -m 'New upstream release of libopenshot-audio for [VERSION]'
+git push launchpad
+
+# Libopenshot Packaging
+cd libopenshot/debian
+dch -i          # Add a new revision at the top of the Debian changelog file
+nano control    # Update version, SO, and Replaces sections
+git mv libopenshot[OLD-SO].install libopenshot[NEW-SO].install
+git commit -m 'New upstream release of libopenshot for [VERSION]'
+git push launchpad
+
+# Openshot-qt Packaging
+cd openshot-qt/debian
+dch -i          # Add a new revision at the top of the Debian changelog file
+nano control    # Update version, SO, and Replaces sections
+git commit -m 'New upstream release of openshot-qt for [VERSION]'
+git push launchpad
+```
+
+- [ ] 9.1 - Update libopenshot-audio debian packaging and [verify build succeeds](https://code.launchpad.net/~openshot.code/+recipe/libopenshot-audio-daily)
+- [ ] 9.2 - Update libopenshot debian packaging and [verify build succeeds](https://code.launchpad.net/~openshot.code/+recipe/libopenshot-daily)
+- [ ] 9.3 - Update openshot-qt debian packaging and [verify build succeeds](https://code.launchpad.net/~openshot.code/+recipe/openshot-qt-daily)
+- [ ] 9.4 - Verify packages appear in [daily PPA](https://code.launchpad.net/~openshot.developers/+archive/ubuntu/libopenshot-daily/+packages)
 
 ## 10. Update Stable PPA
-Coming soon
+Now that we have verified the daily PPA has updated (and correctly versioned) packages, we need to [copy them](https://code.launchpad.net/~openshot.developers/+archive/ubuntu/libopenshot-daily/+copy-packages) to our stable PPA. Choose `Stable PPA` in the first drop-down, `Same Series` in the second drop-down, and `Copy Package` in the final selection. Then click the `Copy Packages` button.
 
 ## 11. Website Release
 Coming soon...
