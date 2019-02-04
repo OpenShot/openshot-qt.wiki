@@ -80,3 +80,6 @@ git push origin --tags
 - [ ] Tag each Git repo with the version number (for example: v2.0.0)
 - [ ] Push tags to GitHub
 - [ ] Verify all tags appear on GitHub
+
+## Create PR (master <= release)
+Once our `release` branches have been tagged correctly (and pushed to GitHub), it is time to create a PR (Pull Request) to merge our `release` branch into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. Also, a new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will be created on GitHub, which will contain all the installers just created.
