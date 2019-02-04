@@ -6,3 +6,50 @@ Before we can start the release process, we need to update the POT translation t
 `python3 src/language/generate_translations.py`
 
 Once the OpenShot.pot file is updated, merge this change into the `develop` branch. [LaunchPad](https://translations.launchpad.net/openshot/2.0/+translations) will automatically detect a change in this file, and make the new translations available on their website. Translators can use LaunchPad to translate these English phrases and words into their own languages. If you are interested in helping translate OpenShot, [instructions](https://github.com/OpenShot/openshot-qt/wiki/Become-a-Translator) are available.
+
+- [ ] Run the generate_translations.py script
+- [ ] Merge OpenShot.pot into `develop` branch
+- [ ] Notify the community (Facebook, Blog post, E-mail launchpad-translators@lists.launchpad.net)
+
+## Download Translations
+Allow the community at least 7 days (and more if possible) to answer the call and submit translations through LaunchPad. Each night, translations are automatically committed to a Bazaar code branch (https://bazaar.launchpad.net/~openshot.code/openshot/translations-2.0/). Run the following commands on that branch to generate the final translation files needed by OpenShot:
+
+```
+bzr branch lp:~openshot.code/openshot/translations-2.0
+cd translations-2.0
+python3 compile.py
+```
+
+This will create the following files:
+* openshot_lang.qrc (a resource file with a list of supported languages)
+* src/locale/OpenShot/output/OpenShot.[LANG-CODE].qm (one of these files for each language)
+
+Now copy those files into the openshot-qt source code, specifically the /src/language/ folder, and merge those changes into the `develop` branch.
+
+- [ ] Pull or branch translations-2.0 bzr branch
+- [ ] Run compile.py script
+- [ ] Copy openshot_lang.qrc and *.qm files to openshot-qt (/src/language/ folder)
+- [ ] Merge these changes into openshot-qt `develop` branch
+
+## Test Translations
+Now that the openshot-qt `develop` branch has updated translations, we need to verify there are no issues in the translations, such as missing placeholders (%s) or the wrong number of placeholders. Run the following script to test all translation files:
+
+`python3 src/language/test_translations.py`
+
+If any errors are reported, [fix them] in LaunchPad(https://translations.launchpad.net/openshot/2.0/+translations) and run through the above `Download Translations` instructions again.
+
+- [ ] Run test_translations.py script
+- [ ] Fix any reported issues in LaunchPad
+
+## Create Release Branch
+Now that we have verified all translations are updated and working correctly, we need to create a release branch for all 3 OpenShot Git repos (libopenshot-audio, libopenshot, and openshot-qt). Run the following commands for each Git repo folder:
+
+```
+cd [GIT REPO FOLDER]
+git checkout develop
+git pull
+git checkout -b release
+git push
+```
+
+This will create and push a release branch to GitHub for each of these OpenShot repos. Our build servers will detect these new branches, and build libraries, package dependencies, and create installers for Linux, Mac, and Windows. These installers will be uploaded automatically to GitHub with the naming pattern: **OpenShot-v[VERSION]-release-candidate-[DATE]**, and will appear on https://www.openshot.org/download/ (under Daily Builds).
