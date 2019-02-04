@@ -68,6 +68,19 @@ It's time for some serious testing! Share the links to our new release candidate
 - [ ] Run **testing plan** successfully on all 3 OSes (Linux, Mac, and Windows)
 - [ ] Fix any bugs in release branch (and repeat these steps again)
 
+## Create Changelog
+This is currently a manual process, to copy all Git logs, and create a hand-cleaned version (for each repo), without all the noise of merging, similar commits, mistake commits, etc.... I also reorder the log in order of importance (at least based on my perception). These change logs are used in a few places (such as the GitHub release page and LaunchPad release page), and it's nice to have them done before moving forward with the release. Run the following commands to output the git log for each repo:
+
+```
+cd [GIT REPO FOLDER]
+git log $(git describe --tags --abbrev=0)..HEAD --oneline --pretty=format:"%C(auto,yellow)%h%C(auto,magenta)% %C(auto,blue)%>(12,trunc)%ad %C(auto,green)%<(25,trunc)%aN%C(auto,reset)%s%C(auto,red)% gD% D" --date=short > "[GIT REPO FOLDER].log"
+```
+
+- [ ] Run script to generate change log files for each repo
+- [ ] Manually remove noise and duplicate entries
+- [ ] Re-order based on perceived importance
+- [ ] Save these files and place them in a safe place (we'll need them soon)
+
 ## Tag Release
 Now that we have verified our release candidate has successfully passed our testing plan on all 3 OSes, it is time for the **moment of truth**! Tag the final commit in the `release` branch with the following pattern: v[VERSION], and push the `release` branch to GitHub again. Run the following commands for each Git repo folder:
 
