@@ -146,19 +146,24 @@ Now that we have verified the daily PPA has updated (and correctly versioned) pa
 ## 11. Create Pull Request (back to develop)
 Coming soon...
 
-## 12. Announce Release
+## 12. Write Blog Post
 It's time to put on the "marketing" hat and adapt our changelogs into a beautiful, readable, and enjoyable promotion of the latest OpenShot features, bug fixes, and improvements. This is also a great opportunity to encourage community engagement with our project, meet new volunteers, find new translators, and generate donations to help fund OpenShot infrastructure costs.
 
 - [ ] 12.1 - Create demo video (optional but highly desirable)
-- [ ] 12.2 - New Patreon post (linking to download page)
-- [ ] 12.3 - New blog post (with screenshots if needed)
-- [ ] 12.4 - Adapt blog post formatting for Kickstarter post (optional but I still enjoy sending updates)
-- [ ] 12.5 - Facebook, Twitter, Linux subreddit, and other social media posts (link to blog post)
-- [ ] 12.6 - Respond to comments and observe if users are able to successfully run the new release
+- [ ] 12.2 - New blog post (with screenshots if needed)
+- [ ] 12.3 - Do not publish the blog post yet
 
 ## 13. Website Release
-Login to the openshot.org admin page (URL not displayed here), and create a new `Release` record. Enter the new version number, the current date, and the URL to the announcement blog post. This will update the current version on our website, will make out download page link to the new installers, and will notify all running clients a new update is available (on launch of OpenShot).
+Login to the openshot.org admin page (URL not displayed here), and create a new `Release` record. Enter the new version number, the current date, and the URL to the announcement blog post. This will update the current version on our website, will make out download page link to the new installers, and will notify all running clients a new update is available (on launch of OpenShot). After this is done, we have officially released OpenShot!
 
 - [ ] 13.1 - Create new release record on openshot.org
 - [ ] 13.2 - [Verify the version number](https://www.openshot.org/version/json/) has updated correctly
 - [ ] 13.3 - [Verify the download page](https://www.openshot.org/download/) has updated correctly (including release notes link)
+
+## 14. Publish Announcement
+Now let's publish our blog post and let the world know about our latest release! Be creative and have fun with these posts. And listen carefully to any immediate feedback, in case users are having difficulty downloading or installing OpenShot.
+
+- [ ] 14.1 - New Patreon post (linking to download page)
+- [ ] 14.2 - Publish blog post
+- [ ] 14.3 - Post Facebook, Twitter, Linux subreddit, and other social media accounts (link to blog post)
+- [ ] 14.4 - Respond to comments and observe if users are able to successfully run the new release
