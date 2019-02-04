@@ -141,18 +141,24 @@ git push launchpad
 ## 10. Update Stable PPA
 Now that we have verified the daily PPA has updated (and correctly versioned) packages, we need to [copy them](https://code.launchpad.net/~openshot.developers/+archive/ubuntu/libopenshot-daily/+copy-packages) to our stable PPA. Choose `Stable PPA` in the first drop-down, `Same Series` in the second drop-down, and `Copy Package` in the final selection. Then click the `Copy Packages` button.
 
-## 11. Website Release
+- [ ] 10.1 - [Copy packages](https://code.launchpad.net/~openshot.developers/+archive/ubuntu/libopenshot-daily/+copy-packages) from daily PPA to stable PPA
+
+## 11. Create Pull Request (back to develop)
 Coming soon...
 
-## 12. Create Pull Request (back to develop)
-Coming soon...
-
-## 13. Announce Release
+## 12. Announce Release
 It's time to put on the "marketing" hat and adapt our changelogs into a beautiful, readable, and enjoyable promotion of the latest OpenShot features, bug fixes, and improvements. This is also a great opportunity to encourage community engagement with our project, meet new volunteers, find new translators, and generate donations to help fund OpenShot infrastructure costs.
 
-- [ ] 13.1 - Create demo video (optional but highly desirable)
-- [ ] 13.2 - New Patreon post (linking to download page)
-- [ ] 13.3 - New blog post (with screenshots if needed)
-- [ ] 13.4 - Adapt blog post formatting for Kickstarter post (optional but I still enjoy sending updates)
-- [ ] 13.5 - Facebook, Twitter, Linux subreddit, and other social media posts (link to blog post)
-- [ ] 13.6 - Respond to comments and observe if users are able to successfully run the new release
+- [ ] 12.1 - Create demo video (optional but highly desirable)
+- [ ] 12.2 - New Patreon post (linking to download page)
+- [ ] 12.3 - New blog post (with screenshots if needed)
+- [ ] 12.4 - Adapt blog post formatting for Kickstarter post (optional but I still enjoy sending updates)
+- [ ] 12.5 - Facebook, Twitter, Linux subreddit, and other social media posts (link to blog post)
+- [ ] 12.6 - Respond to comments and observe if users are able to successfully run the new release
+
+## 13. Website Release
+Login to the openshot.org admin page (URL not displayed here), and create a new `Release` record. Enter the new version number, the current date, and the URL to the announcement blog post. This will update the current version on our website, will make out download page link to the new installers, and will notify all running clients a new update is available (on launch of OpenShot).
+
+- [ ] 13.1 - Create new release record on openshot.org
+- [ ] 13.2 - [Verify the version number](https://www.openshot.org/version/json/) has updated correctly
+- [ ] 13.3 - [Verify the download page](https://www.openshot.org/download/) has updated correctly (including release notes link)
