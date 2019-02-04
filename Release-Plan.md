@@ -81,5 +81,10 @@ git push origin --tags
 - [ ] Push tags to GitHub
 - [ ] Verify all tags appear on GitHub
 
-## Create PR (master <= release)
-Once our `release` branches have been tagged correctly (and pushed to GitHub), it is time to create a PR (Pull Request) to merge our `release` branch into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. Also, a new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will be created on GitHub, which will contain all the installers just created.
+## Create Pull Request (to master)
+Once our `release` branches have been tagged correctly (and pushed to GitHub), it is time to create a PR (Pull Request) to merge our `release` branch into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. A new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will also be created on GitHub, which will contain all the installers just created. Once completed, each installer should be downloaded and verified, to be sure nothing was interrupted during the upload. These installers do not automatically appear on https://www.openshot.org/download/ (this will happen at a later time).
+
+- [ ] Create PR (master <= release) for each repo
+- [ ] Merge them in order (libopenshot-audio, libopenshot, and openshot-qt)
+- [ ] Verify all builds succeed
+- [ ] Verify all builds are uploaded to the correct GitHub release page
