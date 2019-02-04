@@ -36,7 +36,7 @@ Now that the openshot-qt `develop` branch has updated translations, we need to v
 
 `python3 src/language/test_translations.py`
 
-If any errors are reported, [fix them] in LaunchPad(https://translations.launchpad.net/openshot/2.0/+translations) and run through the above `Download Translations` instructions again.
+If any errors are reported, [fix them](https://translations.launchpad.net/openshot/2.0/+translations) in LaunchPad and run through the above `Download Translations` instructions again.
 
 - [ ] Run test_translations.py script
 - [ ] Fix any reported issues in LaunchPad
