@@ -1,6 +1,6 @@
 This document contains all the steps needed for a new release of OpenShot Video Editor. Many things need to happen in a specific sequence during a release, and this is my attempt to document the process.
 
-## Call for Translations
+## 1. Call for Translations
 Before we can start the release process, we need to update the POT translation template (https://github.com/OpenShot/openshot-qt/blob/develop/src/language/OpenShot.pot), which contains all translatable strings contained in OpenShot. Run the following script to update the template file:
 
 `python3 src/language/generate_translations.py`
@@ -11,7 +11,7 @@ Once the OpenShot.pot file is updated, merge this change into the `develop` bran
 - [ ] Merge OpenShot.pot into `develop` branch
 - [ ] Notify the community (Facebook, Blog post, E-mail launchpad-translators@lists.launchpad.net)
 
-## Download Translations
+## 2. Download Translations
 Allow the community at least 7 days (and more if possible) to answer the call and submit translations through LaunchPad. Each night, translations are automatically committed to a Bazaar code branch (https://bazaar.launchpad.net/~openshot.code/openshot/translations-2.0/). Run the following commands on that branch to generate the final translation files needed by OpenShot:
 
 ```
@@ -31,7 +31,7 @@ Now copy those files into the openshot-qt source code, specifically the /src/lan
 - [ ] Copy openshot_lang.qrc and *.qm files to openshot-qt (/src/language/ folder)
 - [ ] Merge these changes into openshot-qt `develop` branch
 
-## Test Translations
+## 3. Test Translations
 Now that the openshot-qt `develop` branch has updated translations, we need to verify there are no issues in the translations, such as missing placeholders (%s) or the wrong number of placeholders. Run the following script to test all translation files:
 
 `python3 src/language/test_translations.py`
@@ -41,7 +41,7 @@ If any errors are reported, [fix them](https://translations.launchpad.net/opensh
 - [ ] Run test_translations.py script
 - [ ] Fix any reported issues in LaunchPad
 
-## Create Release Branch
+## 4. Create Release Branch
 Now that we have verified all translations are updated and working correctly, we need to create a release branch for all 3 OpenShot Git repos (libopenshot-audio, libopenshot, and openshot-qt). Run the following commands for each Git repo folder:
 
 ```
@@ -61,14 +61,14 @@ This will create and push a release branch to GitHub for each of these OpenShot 
 - [ ] Verify build servers succeeded
 - [ ] Verify release-candidate installers appeared on website
 
-## Call for Testing
+## 5. Call for Testing
 It's time for some serious testing! Share the links to our new release candidates with the community (primarily Zulip), in hopes that a few people will help test them out. We have an easy-to-follow [testing plan](Release-Testing-Plan), with test media files available to make this testing process as consistent as possible. Successful tests should be verified on all 3 OSes before continuing. New release candidate commits will likely be needed for fixing bugs and continuing to update translations. Repeat these steps until all testing plans are successful on all OSes.
 
 - [ ] Notify community (on Zulip) of release candidates
 - [ ] Run **testing plan** successfully on all 3 OSes (Linux, Mac, and Windows)
 - [ ] Fix any bugs in release branch (and repeat these steps again)
 
-## Create Changelog
+## 6. Create Changelog
 This is currently a manual process, to copy all Git logs, and create a hand-cleaned version (for each repo), without all the noise of merging, similar commits, mistake commits, etc.... I also reorder the log in order of importance (at least based on my perception). These change logs are used in a few places (such as the GitHub release page and LaunchPad release page), and it's nice to have them done before moving forward with the release. Run the following commands to output the git log for each repo:
 
 ```
@@ -81,7 +81,7 @@ git log $(git describe --tags --abbrev=0)..HEAD --oneline --pretty=format:"%C(au
 - [ ] Re-order based on perceived importance
 - [ ] Save these files and place them in a safe place (we'll need them soon)
 
-## Tag Release
+## 7. Tag Release
 Now that we have verified our release candidate has successfully passed our testing plan on all 3 OSes, it is time for the **moment of truth**! Tag the final commit in the `release` branch with the following pattern: v[VERSION], and push the `release` branch to GitHub again. Run the following commands for each Git repo folder:
 
 ```
@@ -94,7 +94,7 @@ git push origin --tags
 - [ ] Push tags to GitHub
 - [ ] Verify all tags appear on GitHub
 
-## Create Pull Request (to master)
+## 8. Create Pull Request (to master)
 Once our `release` branches have been tagged correctly (and pushed to GitHub), it is time to create a PR (Pull Request) to merge our `release` branch into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. A new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will also be created on GitHub, which will contain all the installers just created. Once completed, each installer should be downloaded and verified, to be sure nothing was interrupted during the upload. These installers do not automatically appear on https://www.openshot.org/download/ (this will happen at a later time).
 
 - [ ] Create PR (master <= release) for each repo
@@ -102,17 +102,17 @@ Once our `release` branches have been tagged correctly (and pushed to GitHub), i
 - [ ] Verify all builds succeed
 - [ ] Verify all builds are uploaded to the correct GitHub release page
 
-## Debian Packaging (for Daily PPA)
+## 9. Debian Packaging (for Daily PPA)
 Coming soon...
 
-## Update Stable PPA
+## 10. Update Stable PPA
 Coming soon
 
-## Website Release
+## 11. Website Release
 Coming soon...
 
-## Create Pull Request (back to develop)
+## 12. Create Pull Request (back to develop)
 Coming soon...
 
-## Announce Release
+## 13. Announce Release
 Coming soon...
