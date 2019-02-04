@@ -101,3 +101,15 @@ Once our `release` branches have been tagged correctly (and pushed to GitHub), i
 - [ ] Merge them in order (libopenshot-audio, libopenshot, and openshot-qt)
 - [ ] Verify all builds succeed
 - [ ] Verify all builds are uploaded to the correct GitHub release page
+
+## Debian Packaging (for PPA)
+Coming soon...
+
+## Website Release
+Coming soon...
+
+## Create Pull Request (back to develop)
+Coming soon...
+
+## Announce Release
+Coming soon...
