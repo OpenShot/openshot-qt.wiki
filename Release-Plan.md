@@ -49,7 +49,14 @@ cd [GIT REPO FOLDER]
 git checkout develop
 git pull
 git checkout -b release
+nano src/classes/info.py (increment version number for openshot-qt)  OR
+nano include/Version.h (increment version number for libopenshot-audio / libopenshot)
 git push
 ```
 
 This will create and push a release branch to GitHub for each of these OpenShot repos. Our build servers will detect these new branches, and build libraries, package dependencies, and create installers for Linux, Mac, and Windows. These installers will be uploaded automatically to GitHub with the naming pattern: **OpenShot-v[VERSION]-release-candidate-[DATE]**, and will appear on https://www.openshot.org/download/ (under Daily Builds).
+
+- [ ] Create `release` branches (libopenshot-audio, libopenshot, and openshot-qt)
+- [ ] Verify version numbers updated
+- [ ] Verify build servers succeeded
+- [ ] Verify release-candidate installers appeared on website
