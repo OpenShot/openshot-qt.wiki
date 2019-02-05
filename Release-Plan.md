@@ -11,7 +11,7 @@ Once the OpenShot.pot file is updated, merge this change into the `develop` bran
 - [ ] 1.2 - Merge OpenShot.pot into `develop` branch
 - [ ] 1.3 - Notify the community (Facebook, Blog post, E-mail launchpad-translators@lists.launchpad.net)
 
-## 2. Download Translations
+## 2. Download Translations & Credits
 Allow the community at least 7 days (and more if possible) to answer the call and submit translations through LaunchPad. Each night, translations are automatically committed to a Bazaar code branch (https://bazaar.launchpad.net/~openshot.code/openshot/translations-2.0/). Run the following commands on that branch to generate the final translation files needed by OpenShot:
 
 ```
@@ -29,7 +29,8 @@ Now copy those files into the openshot-qt source code, specifically the /src/lan
 - [ ] 2.1 - Pull or branch translations-2.0 bzr branch
 - [ ] 2.2 - Run compile.py script
 - [ ] 2.3 - Copy openshot_lang.qrc and *.qm files to openshot-qt (/src/language/ folder)
-- [ ] 2.4 - Merge these changes into openshot-qt `develop` branch
+- [ ] 2.4 - Download donors and contributor credits into `/src/settings/contributors.json`
+- [ ] 2.5 - Merge these changes into openshot-qt `develop` branch
 
 ## 3. Test Translations
 Now that the openshot-qt `develop` branch has updated translations, we need to verify there are no issues in the translations, such as missing placeholders (%s) or the wrong number of placeholders. Run the following script to test all translation files:
@@ -39,7 +40,7 @@ Now that the openshot-qt `develop` branch has updated translations, we need to v
 If any errors are reported, [fix them](https://translations.launchpad.net/openshot/2.0/+translations) in LaunchPad and run through the above `Download Translations` instructions again.
 
 - [ ] 3.1 - Run test_translations.py script
-- [ ] 3.2 - Fix any reported issues in LaunchPad
+- [ ] 3.2 - Fix any reported issues on LaunchPad
 
 ## 4. Create Release Branch
 Now that we have verified all translations are updated and working correctly, we need to create a release branch for all 3 OpenShot Git repos (libopenshot-audio, libopenshot, and openshot-qt). Run the following commands for each Git repo folder:
