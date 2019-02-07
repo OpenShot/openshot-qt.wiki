@@ -24,13 +24,23 @@ This will create the following files:
 * openshot_lang.qrc (a resource file with a list of supported languages)
 * src/locale/OpenShot/output/OpenShot.[LANG-CODE].qm (one of these files for each language)
 
-Now copy those files into the openshot-qt source code, specifically the /src/language/ folder, and merge those changes into the `develop` branch.
+Now copy those files into the openshot-qt source code, into the /src/language/ folder. Next, run the following commands for the openshot-qt Git repo:
+
+```
+cd openshot-qt
+cd src/language
+make
+pyrcc5 openshot_lang.qrc -o openshot_lang.py
+```
+
+That will modify the `openshot_lang.py` file with all the latest translations. Now merge those changes into the `develop` branch.
 
 - [ ] 2.1 - Pull or branch translations-2.0 bzr branch
 - [ ] 2.2 - Run compile.py script
 - [ ] 2.3 - Copy openshot_lang.qrc and *.qm files to openshot-qt (/src/language/ folder)
-- [ ] 2.4 - Download donors and contributor credits into `/src/settings/contributors.json`
-- [ ] 2.5 - Merge these changes into openshot-qt `develop` branch
+- [ ] 2.4 - Run `pyrcc5 openshot_lang.qrc -o openshot_lang.py` from the `src/language` folder
+- [ ] 2.5 - Download donors and contributor credits into `/src/settings/contributors.json`
+- [ ] 2.6 - Merge these changes into openshot-qt `develop` branch
 
 ## 3. Test Translations
 Now that the openshot-qt `develop` branch has updated translations, we need to verify there are no issues in the translations, such as missing placeholders (%s) or the wrong number of placeholders. Run the following script to test all translation files:
