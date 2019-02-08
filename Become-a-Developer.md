@@ -19,8 +19,14 @@ developer!
 Before we can fix any bugs or add any features, we need to get the source code onto your
 computer. These instructions are for Ubuntu Linux, which is the easiest environment to configure
 for OpenShot development. If you are using another OS, I suggest running a virtual machine with
-Ubuntu LTS before continuing any further. If you must use Windows or Mac for development, take a look
-at [these instructions](http://openshot.org/files/libopenshot/InstallationGuide.pdf).
+Ubuntu LTS before continuing any further. 
+
+If you must use Windows or Mac for development, take a look
+at these OS specific instructions:
+
+  * [Linux Build Instructions](https://github.com/OpenShot/libopenshot/wiki/Linux-Build-Instructions)
+  * [Mac Build Instructions](https://github.com/OpenShot/libopenshot/wiki/Mac-Build-Instructions)
+  * [Windows Build Instructions](https://github.com/OpenShot/libopenshot/wiki/Windows-Build-Instructions)
 
 Use git to clone our 3 repositories:
 ```
