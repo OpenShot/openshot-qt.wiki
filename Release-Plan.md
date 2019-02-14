@@ -1,15 +1,17 @@
-This document contains all the steps needed for a new release of OpenShot Video Editor. Many things need to happen in a specific sequence during a release, and this is my attempt to document the process.
+This document contains all the steps needed for a new release of OpenShot Video Editor. Many things need to happen in a specific sequence during a release, and this is my attempt to document the process. Be sure to complete the [Release Testing Plan](../Release-Testing-Plan) first.
 
 ## 1. Call for Translations
 Before we can start the release process, we need to update the POT translation template (https://github.com/OpenShot/openshot-qt/blob/develop/src/language/OpenShot.pot), which contains all translatable strings contained in OpenShot. Run the following script to update the template file:
 
 `python3 src/language/generate_translations.py`
 
-Once the OpenShot.pot file is updated, merge this change into the `develop` branch. [LaunchPad](https://translations.launchpad.net/openshot/2.0/+translations) will automatically detect a change in this file, and make the new translations available on their website. Translators can use LaunchPad to translate these English phrases and words into their own languages. If you are interested in helping translate OpenShot, [instructions](https://github.com/OpenShot/openshot-qt/wiki/Become-a-Translator) are available.
+Once the OpenShot.pot file is updated, merge this change into the `develop` branch. LaunchPad.net **no longer** automatically detects a change in this file, so we will need to [manually upload](https://translations.launchpad.net/openshot/2.0/+translations-upload) the POT file. Translators can use LaunchPad to translate these English phrases and words into their own languages. If you are interested in helping translate OpenShot, [instructions](https://github.com/OpenShot/openshot-qt/wiki/Become-a-Translator) are available.
 
 - [ ] 1.1 - Run the generate_translations.py script
 - [ ] 1.2 - Merge OpenShot.pot into `develop` branch
-- [ ] 1.3 - Notify the community (Facebook, Blog post, E-mail launchpad-translators@lists.launchpad.net)
+- [ ] 1.3 - Manually upload OpenShot.pot to [LaunchPad](https://translations.launchpad.net/openshot/2.0/+translations-upload)
+- [ ] 1.4 - Verify new translatable strings appear on [LaunchPad](https://translations.launchpad.net/openshot/2.0/+translations)
+- [ ] 1.5 - Notify the community (Facebook, Blog post, E-mail launchpad-translators@lists.launchpad.net)
 
 ## 2. Download Translations & Credits
 Allow the community at least 7 days (and more if possible) to answer the call and submit translations through LaunchPad. Each night, translations are automatically committed to a Bazaar code branch (https://bazaar.launchpad.net/~openshot.code/openshot/translations-2.0/). Run the following commands on that branch to generate the final translation files needed by OpenShot:
