@@ -62,12 +62,14 @@ Once all these tests have passed, we are **go for launch**! :rocket:
  
 ## 6. Exports
    - [ ] 6.1 - Simple: choose each profile in list (to verify formats and quality settings load for each one)
-   - [ ] 6.2 - Simple: Export a video: All Formats, MP4 (h.264), high quality (non crf)
-   - [ ] 6.3 - Simple: Export a video: All Formats, MP4 (h.264), low quality (non crf)
+   - [ ] 6.2 - Simple: Export a video: All Formats, MP4 (h.264), high quality (**non crf**)
+   - [ ] 6.3 - Simple: Export a video: All Formats, MP4 (h.264), low quality (**non crf**)
    - [ ] 6.4 - Verify file sizes are different for both videos above
-   - [ ] 6.5 - Simple: Export a video: All Formats, WEBM (vp9), high quality (crf)
-   - [ ] 6.6 - Simple: Export a video: All Formats, WEBM (vp9), low quality (crf)
+   - [ ] 6.5 - Simple: Export a video: All Formats, WEBM (vp9), high quality (**crf**)
+   - [ ] 6.6 - Simple: Export a video: All Formats, WEBM (vp9), low quality (**crf**)
    - [ ] 6.7 - Verify file sizes are different for both videos above
+   - [ ] 6.8 - Export a 30 FPS project to 60 FPS (verify `Fade in` & `Fade out` is exported correctly)
+   - [ ] 6.9 - Export a 30 FPS project to 24 FPS (verify `Fade in` & `Fade out` is exported correctly)
 
 ## 7. Titles
    - [ ] 7.1 - Set SVG editor path and Blender path in preferences
