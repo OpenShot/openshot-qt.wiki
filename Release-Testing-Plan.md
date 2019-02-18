@@ -5,8 +5,8 @@ Once all these tests have passed, we are **go for launch**! :rocket:
 ## 1. Files
    - [ ] 1.1 - Drag and drop on Project Files (video, image, audio)
    - [ ] 1.2 - Drag and drop on Timeline (video, image, audio)
-   - [ ] 1.3 - Use Add File dialog (video, image, audio)
-   - [ ] 1.4 - Delete multiple files from Project Files
+   - [ ] 1.3 - Delete multiple files from Project Files
+   - [ ] 1.4 - Use Import File dialog (video, image, audio)
    - [ ] 1.5 - View file properties (video, image, audio)
    - [ ] 1.6 - Toggle between Thumbnail and Details view
    - [ ] 1.7 - Preview files (video, image, audio)
