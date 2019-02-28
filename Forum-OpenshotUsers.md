@@ -1,28 +1,3 @@
+## OpenShot Subreddit
 
-***
-
- You can get help with our online forum that you could find at his location :
-[http://openshotusers.com/forum/](http://openshotusers.com/forum/)
-
-***
-You had 4 international sections in the following languages:
-* French
-* Spanish
-* German
-* Italian
-
-***
-
-***
-
-
-Vous pouvez obtenir de l'aide avec notre forum en ligne à cette adresse : 
-[http://openshotusers.com/forum/](http://openshotusers.com/forum/)
-
-***
-
-Vous avez 4 sections internationnales dans les languages suivants:
-* Français
-* Espagnol
-* Allemand
-* Italien
+Unfortunately, our forum website (openshotusers.com) is no longer available. If you are looking to discuss OpenShot, ask questions, request features, or share feedback with other users and developers, please visit the [/r/OpenShot/](https://www.reddit.com/r/OpenShot/) subreddit instead.
