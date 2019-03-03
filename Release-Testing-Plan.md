@@ -4,16 +4,15 @@ Once all these tests have passed, we are **go for launch**! :rocket:
 
 ## 1. Files
    - [ ] 1.1 - Drag and drop on Project Files (video, image, audio)
-   - [ ] 1.2 - Drag and drop on Timeline (video, image, audio)
-   - [ ] 1.3 - Delete multiple files from Project Files
-   - [ ] 1.4 - Use Import File dialog (video, image, audio)
-   - [ ] 1.5 - View file properties (video, image, audio)
-   - [ ] 1.6 - Toggle between Thumbnail and Details view
-   - [ ] 1.7 - Preview files (video, image, audio)
-   - [ ] 1.8 - Split files (video, image, audio)
-   - [ ] 1.9 - Details view: add tags to files
-   - [ ] 1.10 - Filter files, type (video, audio, image) and tags
-   - [ ] 1.11 - Drag and drop image sequence into Project Files, verify preview and timeline preview works
+   - [ ] 1.2 - Delete multiple files from Project Files
+   - [ ] 1.3 - Use Import File dialog (video, image, audio)
+   - [ ] 1.4 - View file properties (video, image, audio)
+   - [ ] 1.5 - Toggle between Thumbnail and Details view
+   - [ ] 1.6 - Preview files (video, image, audio)
+   - [ ] 1.7 - Split files (video, audio)
+   - [ ] 1.8 - Details view: add tags to files
+   - [ ] 1.9 - Filter files, type (video, audio, image) and tags
+   - [ ] 1.10 - Drag and drop image sequence into Project Files, verify preview and timeline preview works
 
 ## 2. Clips
    - [ ] 2.1 - Drag and drop Project Files onto timeline (video, image, audio)
