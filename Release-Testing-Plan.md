@@ -33,7 +33,7 @@ Once all these tests have passed, we are **go for launch**! :rocket:
 ## 3. Properties
    - [ ] 3.1 - Hide properties dock, view clip properties
    - [ ] 3.2 - Filter properties
-   - [ ] 3.3 - Use property dropdown to select different selected clips
+   - [ ] 3.3 - Select 2 clips and use property dropdown to select each clip
    - [ ] 3.4 - Adjust scale_x, scale_y, location_x, location_y, alpha, and rotation
    - [ ] 3.5 - Change waveform color property (verify color picker works)
    - [ ] 3.6 - Remove selected clip when properties are visible
