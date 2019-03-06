@@ -29,6 +29,10 @@ Once all these tests have passed, we are **go for launch**! :rocket:
    - [ ] 2.12 - Verify zoom slider works (and CTRL+scroll wheel)
    - [ ] 2.13 - Verify middle mouse click/drag moves the timeline scrollbars
    - [ ] 2.14 - Add to Timeline: verify adding multiple clips to timeline works
+   - [ ] 2.15 - Separate Audio: Single Clip (verify new clip appears with a waveform)
+   - [ ] 2.16 - Separate Audio: Multiple Clips (verify multiple clips appear with waveforms)
+   - [ ] 2.17 - Context menu: Time->Fast->2X (verify clip becomes shorter)
+   - [ ] 2.18 - Context menu: Time->Slow->1/2X (verify clip becomes longer)
 
 ## 3. Properties
    - [ ] 3.1 - Hide properties dock, view clip properties
