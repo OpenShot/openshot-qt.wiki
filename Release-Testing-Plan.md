@@ -83,7 +83,7 @@ Once all these tests have passed, we are **go for launch**! :rocket:
    - [ ] 7.6 - Test with latest version of Blender (blender.org)
 
 ## 8. Misc
-   - [ ] 8.1 - Verify all help menus work correctly
+   - [ ] 8.1 - Verify all help menus work correctly (also test with English and a non-English language)
    - [ ] 8.2 - Verify version in About screen
    - [ ] 8.3 - Verify About screen's 3 buttons (Credits, License, and Close)
    - [ ] 8.4 - Verify credits load with names and data, and filters correctly
