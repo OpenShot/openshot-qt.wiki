@@ -80,7 +80,7 @@ Once all these tests have passed, we are **go for launch**! :rocket:
    - [ ] 7.3 - Edit the created title, both in the title editor, and using Inkscape/Advanced button
    - [ ] 7.4 - Duplicate title in Project Files, and verify new file is created and previews correctly
    - [ ] 7.5 - Create animated title, it should appear in Project Files, and preview correctly on timeline
-   - [ ] 7.6 - Test with latest version of Blender (blender.org)
+   - [ ] 7.6 - Test with latest version of Blender ([blender.org](https://www.blender.org/download/))
 
 ## 8. Misc
    - [ ] 8.1 - Verify all help menus work correctly (also test with English and a non-English language)
