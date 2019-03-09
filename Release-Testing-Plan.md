@@ -21,8 +21,8 @@ Once all these tests have passed, we are **go for launch**! :rocket:
    - [ ] 2.4 - Overlap two clips, transition should be automatically created
    - [ ] 2.5 - Context menu: fade clip in and out
    - [ ] 2.6 - Context menu: animate clip in and out
-   - [ ] 2.7 - Split clip: move playhead over clip, and right click on clip
-   - [ ] 2.8 - Split clips: move playhead over multiple clips, and right click on timeline
+   - [ ] 2.7 - Slice clip: move playhead over clip, and right click on clip
+   - [ ] 2.8 - Slice clips: move playhead over multiple clips, and right click on timeline
    - [ ] 2.9 - Remove single clip and multiple clips
    - [ ] 2.10 - Remove project file, and verify all matching clips are also removed
    - [ ] 2.11 - Verify snapping toggle works on timeline
