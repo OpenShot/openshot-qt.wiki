@@ -58,7 +58,7 @@ Once all these tests have passed, we are **go for launch**! :rocket:
    - [ ] 5.4 - New project, to clear the saved one above
    - [ ] 5.5 - Open project, to reload the saved project from above
    - [ ] 5.6 - Undo/Redo history should still be intact, undo a few times, redo a few times
-   - [ ] 5.7 - Change profile to 'VTC NTSC', verify preview is smaller
+   - [ ] 5.7 - Change profile to 'VCD NTSC', verify preview is smaller
    - [ ] 5.8 - Change profile to 'HD 720p 30 fps', verify preview is clearer
    - [ ] 5.9 - Full screen button should make window large and small again when toggled
    - [ ] 5.10 - Verify profile is correctly set when loading saved project
