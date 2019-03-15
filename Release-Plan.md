@@ -62,7 +62,7 @@ cd [GIT REPO FOLDER]
 git checkout develop
 git pull
 git checkout -b release
-nano src/classes/info.py (increment version number for openshot-qt)  OR
+nano src/classes/info.py (increment VERSION, MINIMUM_LIBOPENSHOT_VERSION, and DATE for openshot-qt)  OR
 nano include/Version.h (increment version number for libopenshot-audio / libopenshot)
 git push
 ```
