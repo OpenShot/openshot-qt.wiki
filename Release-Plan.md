@@ -94,8 +94,16 @@ git log $(git describe --tags --abbrev=0)..HEAD --oneline --pretty=format:"%C(au
 - [ ] 6.3 - Re-order based on perceived importance
 - [ ] 6.4 - Save these files and place them in a safe place (we'll need them soon)
 
-## 7. Tag Release
-Now that we have verified our release candidate has successfully passed our testing plan on all 3 OSes, it is time for the **moment of truth**! Tag the final commit in the `release` branch with the following pattern: v[VERSION], and push the `release` branch to GitHub again. Run the following commands for each Git repo folder:
+## 7. Create Pull Request (to master)
+Now that we have verified our release candidate has successfully passed our testing plan on all 3 OSes, it is time for the **moment of truth**! It is time to create a PR (Pull Request) to merge our `release` branch into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. A new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will also be created on GitHub, which will contain all the installers just created. Once completed, each installer should be downloaded and verified, to be sure nothing was interrupted during the upload. These installers do not automatically appear on https://www.openshot.org/download/ (this will happen at a later time).
+
+- [ ] 7.1 - Create PR (master <= release) for each repo
+- [ ] 7.2 - Merge them in order (libopenshot-audio, libopenshot, and openshot-qt)
+- [ ] 7.3 - Verify all builds succeed
+- [ ] 7.4 - Verify all builds are uploaded to the correct GitHub release page
+
+## 8. Tag Release
+Tag the final commit in the `release` branch with the following pattern: v[VERSION], and push the `release` branch to GitHub again. Run the following commands for each Git repo folder:
 
 ```
 cd [GIT REPO FOLDER]
@@ -103,17 +111,9 @@ git tag v[MAJOR-MINOR-PATCH]
 git push origin --tags
 ```
 
-- [ ] 7.1 - Tag each Git repo with the version number (for example: v2.0.0)
-- [ ] 7.2 - Push tags to GitHub
-- [ ] 7.3 - Verify all tags appear on GitHub
-
-## 8. Create Pull Request (to master)
-Once our `release` branches have been tagged correctly (and pushed to GitHub), it is time to create a PR (Pull Request) to merge our `release` branch into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. A new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will also be created on GitHub, which will contain all the installers just created. Once completed, each installer should be downloaded and verified, to be sure nothing was interrupted during the upload. These installers do not automatically appear on https://www.openshot.org/download/ (this will happen at a later time).
-
-- [ ] 8.1 - Create PR (master <= release) for each repo
-- [ ] 8.2 - Merge them in order (libopenshot-audio, libopenshot, and openshot-qt)
-- [ ] 8.3 - Verify all builds succeed
-- [ ] 8.4 - Verify all builds are uploaded to the correct GitHub release page
+- [ ] 8.1 - Tag each Git repo with the version number (for example: v2.0.0)
+- [ ] 8.2 - Push tags to GitHub
+- [ ] 8.3 - Verify all tags appear on GitHub
 
 ## 9. Debian Packaging (for Daily PPA)
 Our daily and stable PPA (used for distributing OpenShot for Debian-based Linux distros) needs to be updated for each new release. Run the following commands to update the Debian packaging.
