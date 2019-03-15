@@ -103,10 +103,10 @@ Now that we have verified our release candidate has successfully passed our test
 - [ ] 7.4 - Verify all builds are uploaded to the correct GitHub release page
 
 ## 8. Tag Release
-Tag the final commit in the `release` branch with the following pattern: v[VERSION], and push the `release` branch to GitHub again. Run the following commands for each Git repo folder:
+Tag the final commit in the `master` branch with the following pattern: v[VERSION]. Run the following commands for each Git repo folder, or use GitHub to create these tags:
 
 ```
-cd [GIT REPO FOLDER]
+cd [GIT MASTER FOLDER]
 git tag v[MAJOR-MINOR-PATCH]
 git push origin --tags
 ```
