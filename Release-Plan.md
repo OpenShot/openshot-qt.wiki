@@ -55,13 +55,13 @@ If any errors are reported, [fix them](https://translations.launchpad.net/opensh
 - [ ] 3.2 - Fix any reported issues on LaunchPad
 
 ## 4. Create Release Branch
-Now that we have verified all translations are updated and working correctly, we need to create a release branch for all 3 OpenShot Git repos (libopenshot-audio, libopenshot, and openshot-qt). Run the following commands for each Git repo folder:
+Now that we have verified all translations are updated and working correctly, we need to create a release branch for all 3 OpenShot Git repos (libopenshot-audio, libopenshot, and openshot-qt). Run the following commands for each Git repo folder (with the current date - YEAR-MONTH-DAY):
 
 ```
 cd [GIT REPO FOLDER]
 git checkout develop
 git pull
-git checkout -b release
+git checkout -b release-20190320   (Replace the Date)
 nano src/classes/info.py (increment VERSION, MINIMUM_LIBOPENSHOT_VERSION, and DATE for openshot-qt)  OR
 nano include/Version.h (increment version number for libopenshot-audio / libopenshot)
 git push
@@ -69,7 +69,7 @@ git push
 
 This will create and push a release branch to GitHub for each of these OpenShot repos. Our build servers will detect these new branches, and build libraries, package dependencies, and create installers for Linux, Mac, and Windows. These installers will be uploaded automatically to GitHub with the naming pattern: **OpenShot-v[VERSION]-release-candidate-[DATE]**, and will appear on https://www.openshot.org/download/ (under Daily Builds).
 
-- [ ] 4.1 - Create `release` branches (libopenshot-audio, libopenshot, and openshot-qt)
+- [ ] 4.1 - Create `release-DATE` branches (libopenshot-audio, libopenshot, and openshot-qt)
 - [ ] 4.2 - Verify version numbers updated
 - [ ] 4.3 - Verify build servers succeeded
 - [ ] 4.4 - Verify release-candidate installers appeared on website
