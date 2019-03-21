@@ -103,7 +103,7 @@ Now that we have verified our release candidate has successfully passed our test
 - [ ] 7.4 - Verify all builds are uploaded to the correct GitHub release page
 
 ## 8. Tag Release
-Tag the final commit in the `master` branch with the following pattern: v[VERSION]. Run the following commands for each Git repo folder, or use GitHub to create these tags:
+Tag the final commit in the `master` branch with the following pattern: v[VERSION]. Run the following commands for `libopenshot` and `libopenshot-audio` repos, or use GitHub to create these tags:
 
 ```
 cd [GIT MASTER FOLDER]
