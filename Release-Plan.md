@@ -157,17 +157,31 @@ git push launchpad
 - [ ] 9.3 - Update openshot-qt debian packaging and [verify build succeeds](https://code.launchpad.net/~openshot.code/+recipe/openshot-qt-daily)
 - [ ] 9.4 - Verify packages appear in [daily PPA](https://code.launchpad.net/~openshot.developers/+archive/ubuntu/libopenshot-daily/+packages)
 
-## 10. Update Stable PPA
+## 10. Create Archives (tar.gz) for LaunchPad
+Historically, we have always uploaded source code archives on LaunchPad.net. Run the following commands to create the archive files for each repo folder.
+
+```
+cd [GIT REPO FOLDER]
+git checkout master
+git pull
+git archive --format=tar.gz -o [GIT REPO]-[VERSION].tar.gz HEAD
+```
+
+- [ ] 10.1 - Create archives of source code (tar.gz)
+- [ ] 10.2 - [Upload archive for openshot-qt](https://launchpad.net/openshot/) to LaunchPad.net
+- [ ] 10.3 - [Upload archive for libopenshot](https://launchpad.net/libopenshot/) to LaunchPad.net
+
+## 11. Update Stable PPA
 Now that we have verified the daily PPA has updated (and correctly versioned) packages, we need to [copy them](https://code.launchpad.net/~openshot.developers/+archive/ubuntu/libopenshot-daily/+copy-packages) to our stable PPA. Choose `Stable PPA` in the first drop-down, `Same Series` in the second drop-down, and `Copy Package` in the final selection. Then click the `Copy Packages` button.
 
-- [ ] 10.1 - [Copy packages](https://code.launchpad.net/~openshot.developers/+archive/ubuntu/libopenshot-daily/+copy-packages) from daily PPA to stable PPA
+- [ ] 11.1 - [Copy packages](https://code.launchpad.net/~openshot.developers/+archive/ubuntu/libopenshot-daily/+copy-packages) from daily PPA to stable PPA
 
-## 11. Create Pull Request (back to develop)
+## 12. Create Pull Request (back to develop)
 We now need to merge our `master` branch back into our `develop` branch, so our develop branch can also contain all the final changes from our release. 
 
-- [ ] 11.1 - Create PR (develop <= master) for each repo
-- [ ] 11.2 - Merge them in order (libopenshot-audio, libopenshot, and openshot-qt)
-- [ ] 11.3 - Verify all builds succeed
+- [ ] 12.1 - Create PR (develop <= master) for each repo
+- [ ] 12.2 - Merge them in order (libopenshot-audio, libopenshot, and openshot-qt)
+- [ ] 12.3 - Verify all builds succeed
 
 We also need to bump the development version number, so users running the daily build will have a different version number than our release. Run the following commands for the openshot-qt Git repo:
 
@@ -180,24 +194,24 @@ nano src/classes/info.py (append '-dev' to version number for openshot-qt)  OR
 git push
 ```
 
-## 12. Write Blog Post
+## 13. Write Blog Post
 It's time to put on the "marketing" hat and adapt our changelogs into a beautiful, readable, and enjoyable promotion of the latest OpenShot features, bug fixes, and improvements. This is also a great opportunity to encourage community engagement with our project, meet new volunteers, find new translators, and generate donations to help fund OpenShot infrastructure costs.
 
-- [ ] 12.1 - Create demo video (optional but highly desirable)
-- [ ] 12.2 - New blog post (with screenshots if needed)
-- [ ] 12.3 - Do **not** publish the blog post yet (this happens at a later point)
+- [ ] 13.1 - Create demo video (optional but highly desirable)
+- [ ] 13.2 - New blog post (with screenshots if needed)
+- [ ] 13.3 - Do **not** publish the blog post yet (this happens at a later point)
 
-## 13. Website Release
+## 14. Website Release
 Login to the openshot.org admin page (URL not displayed here), and create a new `Release` record. Enter the new version number, the current date, and the URL to the announcement blog post. This will update the current version on our website, will make out download page link to the new installers, and will notify all running clients a new update is available (on launch of OpenShot). After this is done, we have officially released OpenShot!
 
-- [ ] 13.1 - Create new release record on openshot.org
-- [ ] 13.2 - [Verify the version number](https://www.openshot.org/version/json/) has updated correctly
-- [ ] 13.3 - [Verify the download page](https://www.openshot.org/download/) has updated correctly (including release notes link)
+- [ ] 14.1 - Create new release record on openshot.org
+- [ ] 14.2 - [Verify the version number](https://www.openshot.org/version/json/) has updated correctly
+- [ ] 14.3 - [Verify the download page](https://www.openshot.org/download/) has updated correctly (including release notes link)
 
-## 14. Publish Announcement
+## 15. Publish Announcement
 Now let's publish our blog post and let the world know about our latest release! Be creative and have fun with these posts. And listen carefully to any immediate feedback, in case users are having difficulty downloading or installing OpenShot.
 
-- [ ] 14.1 - New Patreon post (linking to download page)
-- [ ] 14.2 - Publish blog post
-- [ ] 14.3 - Post Facebook, Twitter, Linux subreddit, and social media accounts (link to blog post)
-- [ ] 14.4 - Respond to comments and observe if users are able to successfully run the new release
+- [ ] 15.1 - New Patreon post (linking to download page)
+- [ ] 15.2 - Publish blog post
+- [ ] 15.3 - Post Facebook, Twitter, Linux subreddit, and social media accounts (link to blog post)
+- [ ] 15.4 - Respond to comments and observe if users are able to successfully run the new release
