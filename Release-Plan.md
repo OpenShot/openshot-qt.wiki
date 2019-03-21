@@ -137,7 +137,7 @@ We now need to merge our `master` branch back into our `develop` branch, so our 
 - [ ] 10.3 - Verify all builds succeed
 
 ## 11. Debian Packaging (for Daily PPA)
-Our daily and stable PPA (used for distributing OpenShot for Debian-based Linux distros) needs to be updated for each new release. Run the following commands to update the Debian packaging.
+Our daily and stable PPA (used for distributing OpenShot for Debian-based Linux distros) needs to be updated for each new release. Our daily LaunchPad recipe only uses source code from the `develop` branch, so be sure to merge `master` back into `develop` before this step. Run the following commands to update the Debian packaging.
 
 ```
 git clone git+ssh://jonoomph@git.launchpad.net/openshot-packaging
@@ -191,7 +191,7 @@ cd openshot-qt
 git checkout develop
 git pull
 git checkout -b update-version
-nano src/classes/info.py (append '-dev' to version number for openshot-qt)  OR
+nano src/classes/info.py (append '-dev' to version number for openshot-qt)
 git push
 ```
 
