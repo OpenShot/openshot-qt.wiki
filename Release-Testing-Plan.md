@@ -50,6 +50,8 @@ Once all these tests have passed, we are **go for launch**! :rocket:
    - [ ] 4.5 - Adjust top, bottom, left, and right sides of bars
    - [ ] 4.6 - Toggle between 2 effects on 1 clip (properties dropdown)
    - [ ] 4.7 - Remove selected effect, verify effect removal in preview
+   - [ ] 4.8 - Add a common transition (i.e. Circle Out To In) and verify transition covers entire image
+   - [ ] 4.9 - Add an extra transition (i.e. 4 Squares Left Barr) and verify transition covers entire image
 
 ## 5. Projects
    - [ ] 5.1 - New project should clear the current one (and prompt to save if changes were made)
