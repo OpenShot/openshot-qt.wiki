@@ -81,7 +81,7 @@ It's time for some serious testing! Share the links to our new release candidate
 - [ ] 5.2 - Run **testing plan** successfully on all 3 OSes (Linux, Mac, and Windows)
 - [ ] 5.3 - Fix any bugs in release branch (and repeat these steps again)
 
-## 6. Create Changelog
+## 6. Create Changelog and Update AppData File
 This is currently a manual process, to copy all Git logs, and create a hand-cleaned version (for each repo), without all the noise of merging, similar commits, mistake commits, etc.... I also reorder the log in order of importance (at least based on my perception). These change logs are used in a few places (such as the GitHub release page and LaunchPad release page), and it's nice to have them done before moving forward with the release. Run the following commands to output the git log for each repo or download them from the release candidate artifacts on GitLab (`build/install-x64/share/*.log`):
 
 ```
@@ -89,10 +89,18 @@ cd [GIT REPO FOLDER]
 git log $(git describe --tags --abbrev=0)..HEAD --oneline --pretty=format:"%C(auto,yellow)%h%C(auto,magenta)% %C(auto,blue)%>(12,trunc)%ad %C(auto,green)%<(25,trunc)%aN%C(auto,reset)%s%C(auto,red)% gD% D" --date=short > "[GIT REPO FOLDER].log"
 ```
 
+The day of the release (but _prior_ to packaging the final builds), a tag needs to be added to the AppData file for OpenShot. At the bottom of the file, in the `<releases>` stanza, add a new `<release.../>` tag above the existing ones. (The format is pretty self-explanatory.) Run the following command to edit the file:
+
+```
+cd [openshot-qt GIT REPO FOLDER]
+nano xdg/openshot-qt.appdata.xml
+```
+
 - [ ] 6.1 - Run script to generate change log files for each repo
 - [ ] 6.2 - Manually remove noise and duplicate entries
 - [ ] 6.3 - Re-order based on perceived importance
 - [ ] 6.4 - Save these files and place them in a safe place (we'll need them soon)
+- [ ] 6.5 - Add the new release to `xdg/openshot-qt.appdata.xml`
 
 ## 7. Create Pull Request (to master)
 Now that we have verified our release candidate has successfully passed our testing plan on all 3 OSes, it is time for the **moment of truth**! It is time to create a PR (Pull Request) to merge our `release` branch into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. A new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will also be created on GitHub, which will contain all the installers just created. Once completed, each installer should be downloaded and verified, to be sure nothing was interrupted during the upload. These installers do not automatically appear on https://www.openshot.org/download/ (this will happen at a later time).
