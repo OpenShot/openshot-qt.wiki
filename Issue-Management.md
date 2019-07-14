@@ -28,10 +28,11 @@ Milestones are used to track issues targeted for each release. All issues and pu
 To help improve the quality of GitHub issues reported, we have created a new bug reporting website: https://www.openshot.org/issues/new/. This website helps search for duplicate issues, uploads and searches log files for clues, and helps format the GitHub issue.
 
 ## Workflow: 
- - User reports bug on [openshot.org](openshot.org/issues/new/) or [GitHub](github.com/OpenShot/openshot-qt/issues)
- - Bug has no labels by default (which indicates it is a **New** issue)
+ - User opens Issue on [openshot.org](openshot.org/issues/new/) or [GitHub](github.com/OpenShot/openshot-qt/issues)
+   - Issues created using GitHub Issue Templates are auto-labeled "Bug", "Enhancement", or "Question", corresponding to the template chosen
+   - Issues created from openshot.org, or by a user who bypasses the templates, are initially unlabeled
  - Developers scan daily for "New" issues
-   - Add Bug/Enhancement/Question label 
+   - Add or correct Bug/Enhancement/Question label if needed
    - or Add comment and mark as 'Invalid' (Close issue)
    - or if there are no steps to reproduce or no log file, mark as 'Invalid' (Close issue)
  - Fix bug, create new branch, share PR, merge into develop branch
