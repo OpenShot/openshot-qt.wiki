@@ -63,7 +63,7 @@ git checkout develop
 git pull
 git checkout -b release-20190320   (Replace the Date)
 nano src/classes/info.py (increment VERSION, MINIMUM_LIBOPENSHOT_VERSION, and DATE for openshot-qt)  OR
-nano include/Version.h (increment version number for libopenshot-audio / libopenshot)
+nano CMakeLists.txt (increment version number for libopenshot-audio / libopenshot)
 git push
 ```
 
