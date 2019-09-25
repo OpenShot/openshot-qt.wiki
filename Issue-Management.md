@@ -4,7 +4,8 @@ The following document describes the issue management approach used by OpenShot 
    - High-quality, useful issues
    - Organized, labeled issues
    - No duplicate issues
-   - Increased visibility for "hot" issues (affecting a large # of users)
+   - Increased visibility for "**hot**" issues (affecting a large # of users)
+   - Increased visibility for "**newcomer**" issues (easy to fix bugs for new contributors)
 
 ## Basic Labels
    - **bug** (A reproducible issue which is clearly broken)
