@@ -50,9 +50,8 @@ To help improve the quality of GitHub issues reported, we have created a new bug
    - Issues created using GitHub Issue Templates are auto-labeled "Bug", "Feature Request", or "Question", corresponding to the template chosen
    - Issues created from openshot.org, are auto-labeled "Bug"
  - Developers scan daily for "new" or "unlabeled" issues
-   - Add or correct bug/enhancement/question label (if needed)
-   - or Add comment and mark as 'needs info' (Close issue)
-   - or if there are no steps to reproduce or no log file, mark as 'needs info' (Close issue)
- - Fix bug, create new branch, share PR, merge into develop branch
- - Assigned to Milestone (for tracking purposes)
+   - Correct bug/enhancement/question label (if needed)
+   - If there are no steps to reproduce or no log file, mark as 'needs info'
+ - Auto-Close issues marked 'needs info' if user does not respond within **7 days**
+ - Fix bug, create new branch, share PR, merge into develop branch (See [Becoming a Developer](https://github.com/OpenShot/openshot-qt/wiki/Become-a-Developer))
  - Mark bug as Closed
