@@ -15,7 +15,7 @@ The following document describes the issue management approach used by OpenShot 
    - **question** (A general question about how to use OpenShot or about the project). However, it is recommended that users visit our [Reddit community](https://www.openshot.org/forum/) for general questions.
 
 ## Additional Labels
-   - **newcomer** (A high-quality, well understood, and easy to fix issue. **Perfect for new contributors**)
+   - **good first issue** (A high-quality, well understood, and easy to fix issue. **Perfect for new contributors**)
    - **help wanted** (This issue needs additional developer support, or specialized skills to help debug or troubleshoot.)
    - **hot** (An issue which affects **many users** and needs to be fixed immediately)
    - **bounty** (A high-quality issue which OpenShot Studios is willing to offer a cash payment for a solution. This tag is only valid if added by [Jonathan Thomas](https://www.github.com/jonoomph), and details of the bounty are included in the comments of the issue.) 
