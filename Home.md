@@ -4,7 +4,7 @@ OpenShot Video Editor (http://www.openshot.org), is an open-source project dedic
 
 # Table of Contents
 1. Community
-   1. [Goals](Project-Goals)
+   1. [Project Goals](Project-Goals)
    1. [Code of Conduct](Code-of-Conduct)
    1. [Issue Management and Workflow](Issue-Management)
    1. [Become a Developer](Become-a-Developer)
