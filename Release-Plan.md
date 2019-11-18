@@ -93,14 +93,14 @@ The day of the release (but _prior_ to packaging the final builds), a tag needs 
 
 ```
 cd [openshot-qt GIT REPO FOLDER]
-nano xdg/openshot-qt.appdata.xml
+nano xdg/org.openshot.OpenShot.appdata.xml
 ```
 
 - [ ] 6.1 - Run script to generate change log files for each repo
 - [ ] 6.2 - Manually remove noise and duplicate entries
 - [ ] 6.3 - Re-order based on perceived importance
 - [ ] 6.4 - Save these files and place them in a safe place (we'll need them soon)
-- [ ] 6.5 - Add the new release to `xdg/openshot-qt.appdata.xml`
+- [ ] 6.5 - Add the new release to `xdg/org.openshot.OpenShot.appdata.xml`
 
 ## 7. Create Pull Request (to master)
 Now that we have verified our release candidate has successfully passed our testing plan on all 3 OSes, it is time for the **moment of truth**! It is time to create a PR (Pull Request) to merge our `release` branch into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. A new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will also be created on GitHub, which will contain all the installers just created. Once completed, each installer should be downloaded and verified, to be sure nothing was interrupted during the upload. These installers do not automatically appear on https://www.openshot.org/download/ (this will happen at a later time).
