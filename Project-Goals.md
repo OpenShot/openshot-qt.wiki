@@ -4,7 +4,7 @@ OpenShot Video Editor (http://www.openshot.org), is an open-source project dedic
 
 ***
 
-## SIMPLE: Be simple enough for my Mom & Dad to use (even though I know they won't)
+## SIMPLE: Be simple enough for my Mom & Dad to use
 In other words, it should be simple & approachable by **all** people, including non-technical and non-video editing backgrounds. Simple interface (initially at least), friendly help prompts, tool-tips, etc...
 
 ## POWERFUL: High quality video editing & animation features
