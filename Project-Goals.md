@@ -1,6 +1,8 @@
 # OpenShot Goals
 
-OpenShot Video Editor (http://www.openshot.org), is an open-source project dedicated to delivering high quality video editing and animation solutions to the world. This document outlines some of the high-level goals I have for the future of OpenShot. This is a living document, and will continuously evolve, but in the spirit of open-source and transparency, I wanted to share my thoughts and goals for the project.
+OpenShot Video Editor (http://www.openshot.org), is an open-source project dedicated to delivering high quality video editing and animation solutions to the world. 
+
+This document outlines some of the high-level goals I have for the future of OpenShot. This is a living document, and will continuously evolve, but in the spirit of open-source and transparency, I wanted to share my thoughts and goals for the project.
 
 ***
 
