@@ -9,7 +9,7 @@ Once all these tests have passed, we are **go for launch**! :rocket:
    - [ ] 1.4 - View file properties (video, image, audio)
    - [ ] 1.5 - Toggle between Thumbnail and Details view
    - [ ] 1.6 - Preview files (video, image, audio)
-   - [ ] 1.7 - Split files (video, audio)
+   - [ ] 1.7 - Split clips (video, audio)
    - [ ] 1.8 - Details view: add tags to files
    - [ ] 1.9 - Filter files, type (video, audio, image) and tags
    - [ ] 1.10 - Drag and drop image sequence into Project Files, verify preview and timeline preview works
