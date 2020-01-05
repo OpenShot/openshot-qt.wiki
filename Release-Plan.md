@@ -82,7 +82,7 @@ This will create and push a release branch to GitHub for each of these OpenShot 
 - [ ] 5.2 - Verify version numbers updated
 - [ ] 5.3 - Verify build servers succeeded
 - [ ] 5.4 - Verify release-candidate installers appeared on website
-- [ ] 5.5 - Create a **WIP Release PR** on GitHub for each repo (libopenshot-audio, libopenshot, and openshot-qt). This will allow the community to view the release, participate in merging changes into it, and can be used in the future to view the comments and collaboration for each release.
+- [ ] 5.5 - Create a **WIP Release PR** on GitHub for each repo (libopenshot-audio, libopenshot, and openshot-qt), pointing to **master** branch. This will allow the community to view the release, participate in merging changes into it, and can be used in the future to view the comments and collaboration for each release.
 
 ## 6. Call for Testing
 It's time for some serious testing! Share the links to our new release candidates with the community (primarily Zulip), in hopes that a few people will help test them out. We have an easy-to-follow [testing plan](Release-Testing-Plan), with test media files available to make this testing process as consistent as possible. Successful tests should be verified on all 3 OSes before continuing. New release candidate commits will likely be needed for fixing bugs and continuing to update translations. Repeat these steps until all testing plans are successful on all OSes.
@@ -112,12 +112,12 @@ nano xdg/org.openshot.OpenShot.appdata.xml
 - [ ] 7.4 - Save these files and place them in a safe place (we'll need them soon)
 - [ ] 7.5 - Add the new release to `xdg/org.openshot.OpenShot.appdata.xml`
 
-## 8. Create Pull Request (to master)
-Now that we have verified our release candidate has successfully passed our testing plan on all 3 OSes, it is time for the **moment of truth**! It is time to create a PR (Pull Request) to merge our `release` branch into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. A new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will also be created on GitHub, which will contain all the installers just created. Once completed, each installer should be downloaded and verified, to be sure nothing was interrupted during the upload. These installers do not automatically appear on https://www.openshot.org/download/ (this will happen at a later time).
+## 8. Merge Pull Requests (to master)
+Now that we have verified our release candidate has successfully passed our testing plan on all 3 OSes, it is time for the **moment of truth**! It is time to merge our `release` branch PRs into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. A new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will also be created on GitHub, which will contain all the installers just created. Once completed, each installer should be downloaded and verified, to be sure nothing was interrupted during the upload. These installers do not automatically appear on https://www.openshot.org/download/ (this will happen at a later time).
 
-- [ ] 8.1 - Create PR (master <= release) for each repo
-- [ ] 8.2 - Merge them in order (libopenshot-audio, libopenshot, and openshot-qt)
-- [ ] 8.3 - Verify all builds succeed
+- [ ] 8.1 - Verify PR target (master <= release) for each repo
+- [ ] 8.2 - Merge them in order (libopenshot-audio, libopenshot, and openshot-qt), and wait for each to finish before starting the next.
+- [ ] 8.3 - Verify all builds succeed (one by one)
 - [ ] 8.4 - Verify all builds are uploaded to the correct GitHub release page
 
 ## 9. Tag Release
