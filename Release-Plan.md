@@ -122,15 +122,18 @@ Now that we have verified our release candidate has successfully passed our test
 - [ ] 8.4 - Verify all builds are uploaded to the correct GitHub release page
 
 ## 9. Tag Release
-Tag the final commit in the `master` branch with the following pattern: v[VERSION]. Run the following commands for `libopenshot` and `libopenshot-audio` repos, or use GitHub to create these tags:
+Tag the final commit in the `master` branch with the following pattern: v[VERSION]. Run the following commands for **ONLY** `libopenshot` and `libopenshot-audio` repos, or use GitHub to create these tags:
 
 ```
-cd [GIT MASTER FOLDER]
+cd [GIT REPO FOLDER]
+git fetch
+git checkout master
+git pull
 git tag v[MAJOR-MINOR-PATCH]
 git push origin --tags
 ```
 
-- [ ] 9.1 - Tag each Git repo with the version number (for example: v2.0.0)
+- [ ] 9.1 - Tag `libopenshot-audio` and `libopenshot` Git repos with the version number (for example: v2.0.0)
 - [ ] 9.2 - Push tags to GitHub
 - [ ] 9.3 - Verify all tags appear on GitHub
 
@@ -142,16 +145,28 @@ cd [GIT REPO FOLDER]
 git checkout master
 git pull
 git archive --format=tar.gz -o [GIT REPO]-[VERSION].tar.gz HEAD
+gpg --armor --sign --detach-sig [GIT REPO]-[VERSION].tar.gz
 ```
 
-- [ ] 10.1 - Create archives of source code (tar.gz)
+- [ ] 10.1 - Create archives (and GPG signatures) of source code (tar.gz)
 - [ ] 10.2 - [Upload archive for openshot-qt](https://launchpad.net/openshot/) to LaunchPad.net
 - [ ] 10.3 - [Upload archive for libopenshot](https://launchpad.net/libopenshot/) to LaunchPad.net
 
 ## 11. Create Pull Request (back to develop)
-We now need to merge our `master` branch back into our `develop` branch, so our develop branch can also contain all the final changes from our release. 
+We now need to merge our `master` branch back into our `develop` branch, so our develop branch can also contain all the final changes from our release. However, there will likely be a conflict between version numbers. The following steps are recommended, since merging 2 protected branches (develop, master) will not allow us to resolve any conflicts.
 
-- [ ] 11.1 - Create PR (develop <= master) for each repo
+```
+cd [GIT REPO FOLDER]
+git checkout master
+git pull
+git checkout develop
+git pull
+git checkout -b merge-master-into-develop
+git merge master   (MANUALLY RESOLVE ANY CONFLICTS)
+git push
+```
+
+- [ ] 11.1 - Create PR for each repo (use a new, unprotected branch to merge master first)
 - [ ] 11.2 - Merge them in order (libopenshot-audio, libopenshot, and openshot-qt)
 - [ ] 11.3 - Verify all builds succeed
 
