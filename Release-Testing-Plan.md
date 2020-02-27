@@ -91,3 +91,4 @@ Once all these tests have passed, we are **go for launch**! :rocket:
    - [ ] 8.4 - Verify credits load with names and data, and filters correctly
    - [ ] 8.5 - Verify Views->Simple and Views->Advanced work correctly
    - [ ] 8.6 - Delete ~/.openshot_qt/ folder, and verify initial settings and screen size and layout
+   - [ ] 8.7 - Verify UTF-8 file paths are supported with non-ASCII characters (i.e. a folder named `昨夜`, and a project file named `昨夜.osp`). Save the project, restart OpenShot, Load the project. Verify all files load, and no errors appear.
