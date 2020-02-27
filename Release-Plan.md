@@ -41,7 +41,7 @@ That will modify the `openshot_lang.py` file with all the latest translations. N
 - [ ] 2.2 - Run compile.py script
 - [ ] 2.3 - Copy openshot_lang.qrc and *.qm files to openshot-qt (/src/language/ folder)
 - [ ] 2.4 - Run `pyrcc5 openshot_lang.qrc -o openshot_lang.py` from the `src/language` folder
-- [ ] 2.5 - Download donors and contributor credits into `/src/settings/contributors.json`
+- [ ] 2.5 - Download donors and supporter credits into `/src/settings/supporters.json`
 - [ ] 2.6 - Merge these changes into openshot-qt `develop` branch
 
 ## 3. Test Translations
