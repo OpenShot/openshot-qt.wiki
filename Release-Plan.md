@@ -87,9 +87,9 @@ nano src/classes/info.py (increment VERSION, MINIMUM_LIBOPENSHOT_VERSION, and DA
 git push
 ```
 
-- [ ] 5.1 - Update version for libopenshot-audio
-- [ ] 5.2 - Update version for libopenshot (and dependency version to libopenshot-audio)
-- [ ] 5.3 - Update version for openshot-qt (and dependency version to libopenshot)
+- [ ] 5.1 - Update version for libopenshot-audio and [verify build succeeds](https://code.launchpad.net/~openshot.code/+recipe/libopenshot-audio-daily)
+- [ ] 5.2 - Update version for libopenshot (and dependency version to libopenshot-audio) and [verify build succeeds](https://code.launchpad.net/~openshot.code/+recipe/libopenshot-daily)
+- [ ] 5.3 - Update version for openshot-qt (and dependency version to libopenshot) and [verify build succeeds](https://code.launchpad.net/~openshot.code/+recipe/openshot-qt-daily)
 - [ ] 5.4 - Add the new release to `xdg/org.openshot.OpenShot.appdata.xml`
 
 ## 6. Create Release Branch
