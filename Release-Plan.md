@@ -71,6 +71,13 @@ Be sure to append `-dev1` to all version numbers. For example:
 2.5.0-dev1
 0.2.0-dev1
 0.2.5-dev1
+```
+
+A tag needs to be added to the AppData file for OpenShot. At the bottom of the file, in the `<releases>` stanza, add a new `<release.../>` tag above the existing ones. (The format is pretty self-explanatory.) Run the following command to edit the file:
+
+```
+cd [openshot-qt GIT REPO FOLDER]
+nano xdg/org.openshot.OpenShot.appdata.xml
 
 cd [GIT REPO FOLDER]
 git checkout develop
@@ -79,6 +86,11 @@ nano src/CMakeLists.txt (increment FIND_PACKAGE(OpenShotAudio 0.1.9 REQUIRED) fo
 nano src/classes/info.py (increment VERSION, MINIMUM_LIBOPENSHOT_VERSION, and DATE for openshot-qt)
 git push
 ```
+
+- [ ] 5.1 - Update version for libopenshot-audio
+- [ ] 5.2 - Update version for libopenshot (and dependency version to libopenshot-audio)
+- [ ] 5.3 - Update version for openshot-qt (and dependency version to libopenshot)
+- [ ] 5.4 - Add the new release to `xdg/org.openshot.OpenShot.appdata.xml`
 
 ## 6. Create Release Branch
 Now that we have verified all translations are updated and working correctly, we need to create a release branch for all 3 OpenShot Git repos (libopenshot-audio, libopenshot, and openshot-qt). Run the following commands for each Git repo folder (with the current date - YEAR-MONTH-DAY):
@@ -117,18 +129,10 @@ cd [GIT REPO FOLDER]
 git log $(git describe --tags --abbrev=0)..HEAD --oneline --pretty=format:"%C(auto,yellow)%h%C(auto,magenta)% %C(auto,blue)%>(12,trunc)%ad %C(auto,green)%<(25,trunc)%aN%C(auto,reset)%s%C(auto,red)% gD% D" --date=short > "[GIT REPO FOLDER].log"
 ```
 
-The day of the release (but _prior_ to packaging the final builds), a tag needs to be added to the AppData file for OpenShot. At the bottom of the file, in the `<releases>` stanza, add a new `<release.../>` tag above the existing ones. (The format is pretty self-explanatory.) Run the following command to edit the file:
-
-```
-cd [openshot-qt GIT REPO FOLDER]
-nano xdg/org.openshot.OpenShot.appdata.xml
-```
-
 - [ ] 8.1 - Run script to generate change log files for each repo
 - [ ] 8.2 - Manually remove noise and duplicate entries
 - [ ] 8.3 - Re-order based on perceived importance
 - [ ] 8.4 - Save these files and place them in a safe place (we'll need them soon)
-- [ ] 8.5 - Add the new release to `xdg/org.openshot.OpenShot.appdata.xml`
 
 ## 9. Merge Pull Requests (to master)
 Now that we have verified our release candidate has successfully passed our testing plan on all 3 OSes, it is time for the **moment of truth**! It is time to merge our `release` branch PRs into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. A new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will also be created on GitHub, which will contain all the installers just created. Once completed, each installer should be downloaded and verified, to be sure nothing was interrupted during the upload. These installers do not automatically appear on https://www.openshot.org/download/ (this will happen at a later time).
