@@ -176,6 +176,8 @@ gpg --armor --sign --detach-sig [GIT REPO]-[VERSION].tar.gz
 ## 12. Create Pull Request (back to develop)
 We now need to merge our `master` branch back into our `develop` branch, so our develop branch can also contain all the final changes from our release. However, there will likely be a conflict between version numbers. The following steps are recommended, since merging 2 protected branches (develop, master) will not allow us to resolve any conflicts.
 
+NOTE: Be sure to bump the -`dev1` version before merging into `develop`
+
 ```
 cd [GIT REPO FOLDER]
 git checkout master
@@ -184,6 +186,7 @@ git checkout develop
 git pull
 git checkout -b merge-master-into-develop
 git merge master   (MANUALLY RESOLVE ANY CONFLICTS)
+# UPDATE '-dev1' version
 git push
 ```
 
