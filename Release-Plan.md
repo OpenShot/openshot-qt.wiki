@@ -186,7 +186,7 @@ git checkout develop
 git pull
 git checkout -b merge-master-into-develop
 git merge master   (MANUALLY RESOLVE ANY CONFLICTS)
-# UPDATE '-dev1' version
+# UPDATE '-dev2' version
 git push
 ```
 
@@ -241,36 +241,24 @@ Now that we have verified the daily PPA has updated (and correctly versioned) pa
 
 - [ ] 14.1 - [Copy packages](https://code.launchpad.net/~openshot.developers/+archive/ubuntu/libopenshot-daily/+copy-packages) from daily PPA to stable PPA
 
-## 15. Update Develop Version
-We need to bump the development version number, so users running the daily build will have a different version number than our release. Run the following commands for the openshot-qt Git repo:
-
-```
-cd openshot-qt
-git checkout develop
-git pull
-git checkout -b update-version
-nano src/classes/info.py (append '-dev' to version number for openshot-qt)
-git push
-```
-
-## 16. Write Blog Post
+## 15. Write Blog Post
 It's time to put on the "marketing" hat and adapt our changelogs into a beautiful, readable, and enjoyable promotion of the latest OpenShot features, bug fixes, and improvements. This is also a great opportunity to encourage community engagement with our project, meet new volunteers, find new translators, and generate donations to help fund OpenShot infrastructure costs.
 
-- [ ] 16.1 - Create demo video (optional but highly desirable)
-- [ ] 16.2 - New blog post (with screenshots if needed)
-- [ ] 16.3 - Do **not** publish the blog post yet (this happens at a later point)
+- [ ] 15.1 - Create demo video (optional but highly desirable)
+- [ ] 15.2 - New blog post (with screenshots if needed)
+- [ ] 15.3 - Do **not** publish the blog post yet (this happens at a later point)
 
-## 17. Website Release
+## 16. Website Release
 Login to the openshot.org admin page (URL not displayed here), and create a new `Release` record. Enter the new version number, the current date, and the URL to the announcement blog post. This will update the current version on our website, will make out download page link to the new installers, and will notify all running clients a new update is available (on launch of OpenShot). After this is done, we have officially released OpenShot!
 
-- [ ] 17.1 - Create new release record on openshot.org
-- [ ] 17.2 - [Verify the version number](https://www.openshot.org/version/json/) has updated correctly
-- [ ] 17.3 - [Verify the download page](https://www.openshot.org/download/) has updated correctly (including release notes link)
+- [ ] 16.1 - Create new release record on openshot.org
+- [ ] 16.2 - [Verify the version number](https://www.openshot.org/version/json/) has updated correctly
+- [ ] 16.3 - [Verify the download page](https://www.openshot.org/download/) has updated correctly (including release notes link)
 
-## 18. Publish Announcement
+## 17. Publish Announcement
 Now let's publish our blog post and let the world know about our latest release! Be creative and have fun with these posts. And listen carefully to any immediate feedback, in case users are having difficulty downloading or installing OpenShot.
 
-- [ ] 18.1 - New Patreon post (linking to download page)
-- [ ] 18.2 - Publish blog post
-- [ ] 18.3 - Post Facebook, Twitter, Linux subreddit, and social media accounts (link to blog post)
-- [ ] 18.4 - Respond to comments and observe if users are able to successfully run the new release
+- [ ] 17.1 - New Patreon post (linking to download page)
+- [ ] 17.2 - Publish blog post
+- [ ] 17.3 - Post Facebook, Twitter, Linux subreddit, and social media accounts (link to blog post)
+- [ ] 17.4 - Respond to comments and observe if users are able to successfully run the new release
