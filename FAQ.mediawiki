@@ -87,10 +87,6 @@ When using daily version, it is recommended to disable the auto-save to prevent 
 	
 
 =Linux=
-==Blender==
-dr0i needs relative  path For 
-<blockquote>"Linux I discovered that an absolute path doesn't work - openshot always seems to append the path to blender to your home directory. So, only relative paths (starting from your home directory) are working."</blockquote>
-	
 
 ===AppImage limitations===
 Hardware accelleration is not supported, and connections with Blender and Openshot will not work.  
@@ -99,6 +95,12 @@ Hardware accelleration is not supported, and connections with Blender and Opensh
 ===flatpack limitations=== 
 Hardware accelleration is not supported, and connections with Blender and Openshot will not work. 						
 https://github.com/OpenShot/openshot-qt/issues/3296
+
+==Blender==
+dr0i needs relative  path For 
+<blockquote>"Linux I discovered that an absolute path doesn't work - openshot always seems to append the path to blender to your home directory. So, only relative paths (starting from your home directory) are working."</blockquote>
+	
+
 
 =Windows=
 ===Windows Store Issues===
