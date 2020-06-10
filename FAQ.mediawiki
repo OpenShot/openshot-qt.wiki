@@ -26,14 +26,14 @@ https://github.com/OpenShot/openshot-qt/issues/3102
 ===My video is too HD, how do I improve performance?===
 https://github.com/OpenShot/openshot-qt/issues/960
 
-===Which encoder/settings should I use?===
+===Which encoder/settings should I use? (Todo)===
 
 ==Blender==
 ===Which version do I need?===
 Before 2.44, you need below 2.8
 After OpenShot 2.5, you need 2.8 or above required
 
-===How can I make my own Blender scripts?====
+===How can I make my own Blender scripts?===
 Introduction by Jonathan Thomas  https://www.openshot.org/blog/2010/07/11/behind-scenes-animating-title/
 
 Tutorial by Yann (2012) p http://morere.eu/spip.php?article169
@@ -42,7 +42,7 @@ Tutorial by Yann (2012) p http://morere.eu/spip.php?article169
 Correct, only Bfont is currently supported. It is a bug that other fonts are offered in the interface
 [https://github.com/OpenShot/openshot-qt/issues/3269 issue3269]
 
-===Why can I not render Asian letters?====
+===Why can I not render Asian letters?===
 This is a combination of a limit of OpenShot to only support B-Font, and the limit in Blender/ that requires a different font that supports Asian letters, because B-font does not. 
 
 [https://github.com/OpenShot/openshot-qt/issues/3269 'see issue 3269']
@@ -119,7 +119,7 @@ Probably not. Feel free to give it a try, let us know if things '''do''' work. B
 https://devblogs.microsoft.com/directx/directx-heart-linux/
 
 
-==Audio issues==
+==Audio issues  (Todo)==
 
 ===no sound===
 https://github.com/OpenShot/openshot-qt/issues/3116
