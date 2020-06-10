@@ -7,12 +7,9 @@ https://github.com/OpenShot/openshot-qt/issues/3503
 
 ==='Timeline' Tutorial Popup Extends Off Bottom Edge Of Screen===
 For some users running OpenShot on smaller displays, the automatic positioning of the third Tutorial popup may cause it to extend off the bottom edge of the screen, making it impossible to hit the Next button and advance to the next step in the tutorial.
-
-
 [https://github.com/OpenShot/openshot-qt/wiki/Workarounds-for-Known-Bugs Workarounds for Known Bugs
 ]
 
-https://github.com/OpenShot/openshot-qt/wiki/Workarounds-for-Known-Bugs
 ===How can I export small clips? ===
 This [https://www.reddit.com/r/OpenShot/comments/g32m05/exporting_sections_and_frame_numbers/ tutorial] by Andrew Bullen explains how. 
 The frame number will simply be displayed in the interface in the next Openshot version. 
