@@ -97,8 +97,9 @@ Hardware accelleration is not supported, and connections with Blender and Opensh
 https://github.com/OpenShot/openshot-qt/issues/3296
 
 ==Blender==
-dr0i needs relative  path For 
+dr0i wrote:  
 <blockquote>"Linux I discovered that an absolute path doesn't work - openshot always seems to append the path to blender to your home directory. So, only relative paths (starting from your home directory) are working."</blockquote>
+https://github.com/OpenShot/openshot-qt/issues/3482
 	
 
 
