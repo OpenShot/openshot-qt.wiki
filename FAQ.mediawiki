@@ -104,6 +104,11 @@ Hardware accelleration is not supported, and connections with Blender and Opensh
 Hardware accelleration is not supported, and connections with Blender and Openshot will not work. 						
 https://github.com/OpenShot/openshot-qt/issues/3296
 
+===New install shows older version===
+If you are on Linux,, you are actually launching the 'native' Openshot that ships with your distro.
+The Appimage (that you downloaded) when it launched should have asked if you wanted to create a desktop shortcut. If you look thought your start menu items,,you should see two Openshot shortcuts( providing your chose to create a shortcut icon) for the newly downloaded Appimage when you launched 
+it. [https://github.com/OpenShot/openshot-qt/issues/3541 "issue 3541"]
+
 ==Blender==
 dr0i wrote:  https://github.com/OpenShot/openshot-qt/issues/2550
 <blockquote>"On ubuntu 20 and OpenShot version 2.4.3 and blender 2.78 I discovered that an absolute path doesn't work - openshot always seems to append the path to blender to your home directory. So, only relative paths (starting from your home directory) are working."</blockquote>
