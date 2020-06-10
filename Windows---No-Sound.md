@@ -2,8 +2,8 @@ _[Back to the FAQ](FAQ)_
 
 Wrong settings may cause several sound issues under windows. It can prevent hearing sound during playback in the interface, during encoding or even mute sound in third party programs while OpenShot is opened.
 
-Answers were taken from discussion in https://github.com/OpenShot/openshot-qt/issues/3116
-If a solution worked, please go there and tell which solution and for which hardware. 
+Answers and images were taken from discussion in https://github.com/OpenShot/openshot-qt/issues/3116
+If a solution worked, please go there and tell us which solution and for which hardware. 
 
 ![Communications tab](https://user-images.githubusercontent.com/19683044/70423320-ed1fc700-1a75-11ea-858a-f1949ca984fa.png)
 
