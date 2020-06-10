@@ -26,4 +26,6 @@ Playback devices > the_device_name > Properties > Communications:
 4 Try disabling 'Audio Enhancements' under the advanced settings tab of your audio device. 
 ![Disable Audio Enhancements](https://user-images.githubusercontent.com/62191951/79688041-bfc8fe00-824b-11ea-8e57-939584f5e11b.jpg)
 
+5 for headphones, first plug in the headphones and then start OpenShot afterwards
+[https://github.com/OpenShot/openshot-qt/issues/2565 issue2565]
  
