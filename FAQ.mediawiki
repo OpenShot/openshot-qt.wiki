@@ -127,9 +127,10 @@ Probably not. Feel free to give it a try, let us know if things '''do''' work. B
 https://devblogs.microsoft.com/directx/directx-heart-linux/
 
 
-==Audio issues  (Todo)==
+==Audio issues==
 
 ===no sound===
+[[Windows Audio Issues]]
 https://github.com/OpenShot/openshot-qt/issues/3116
 
 ===audio popping===
