@@ -1,0 +1,49 @@
+<i>These are tutorials created by users unrelated to the project. We are not responsible for their quality, nor are they for the working of the program. 
+Keep in mind that some settings in the program may have changed since the tutorials were made. 
+Please be respectful of their effort. </i>
+
+=Text Tutorials=
+==General==
+OpenShot Video Editor Tutorial Playlist  
+[https://www.youtube.com/watch?v=1k-ISfd-YBE&list=PLymupH2aoNQNezYzv2lhSwvoyZgLp1Q0T  Jonathan Thomas] (2017)
+==By topic==
+Mosaic screen with multiple videos simultaneously possible, how?
+[https://www.reddit.com/r/OpenShot/comments/fsuftx/mosaic_screen_with_multiple_videos_simultaneously/fnkr1i7/?utm_source=share&utm_medium=web2x Andrew Bullen](2020)
+
+How to create animated 3D title with Blender [http://morere.eu/spip.php?article169 Yann](2012)
+
+
+
+=Video Tutorials=
+==General==
+==By topic==
+Animate a Title Card with Inkscape/Openshot by [https://www.youtube.com/watch?v=HuiJg8vC-HE academicaesthetic] (2016)
+How to Create Lower Thirds (Animated Lower Thirds) EP618 [https://www.youtube.com/watch?v=E6uBenIqtpg Geekoutdoors.com] (2018)
+How To Zoom in OpenShot | Keyframe, Animation & Ease in/out Tutorial [https://www.youtube.com/watch?v=nEyrC1v-M1s TuxDesigner] (2016)
+Openshot How To Create YouTube Subscribe Button With Animation | Openshot Tutorial [https://www.youtube.com/watch?v=P8T6p_sZHZc Geekoutdoors] (2020)
+
+OPENSHOT TUTORIAL: How to Setup Blender and Inkscape in Windows EP720 [https://www.youtube.com/watch?v=Yt9e5ARrL2o Geekoutdoors] (2018)
+
+=Video Editing Basics=
+==Text==
+==Video==
+
+=Related Program Tutorials=
+==Inkscape==
+==Blender==
+==Audacity==
+==OBS Studio==
+==Video up-scaling / AI==
+How to upscale videos — 4 easy methods to upscale 720p to 4k [https://www.youtube.com/watch?v=7Nr5YmCU0po GreenBox] (2020)
+FAST WAIFU2X VIDEO UPSCALING! Dandere2x Tutorial [https://www.youtube.com/watch?v=5grmGE5al2A thatweeblife] (2019)
+
+==etc==
+
+
+=Other languages=
+==Language==
+===Text===
+===Video===
+==Language==
+===Text===
+===Video===
