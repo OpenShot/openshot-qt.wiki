@@ -10,6 +10,7 @@ OpenShot Video Editor (http://www.openshot.org), is an open-source project dedic
    1. [Become a Developer](Become-a-Developer)
    1. [Become a Translator](Become-a-Translator)
 1. Product
+   1. [Daily Build Testing Plan](Daily Build Testing Plan)
    1. [Release Testing Plan](Release-Testing-Plan)
    1. [Release Plan](Release-Plan)
 1. Troubleshooting
