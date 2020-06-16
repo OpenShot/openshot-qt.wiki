@@ -16,5 +16,5 @@ OpenShot Video Editor (http://www.openshot.org), is an open-source project dedic
 1. Troubleshooting
    1. [FAQ](FAQ)
    2. [Third Party Tutorials (WIP)](Third-Party-Tutorials-(WIP))
-   3. [Windows Launch Issues](Windows-Launch-Issues-(cx_Freeze-errors))]
+   3. [Windows Launch Issues](Windows-Launch-Issues-cx_Freeze-errors)
 
