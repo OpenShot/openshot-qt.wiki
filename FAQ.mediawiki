@@ -7,7 +7,7 @@ https://github.com/OpenShot/openshot-qt/issues/3503
 
 ===Audio file crashes OpenShot===
 (Some) MP3 files containing cover art cause OpenShot to crash on Preview/Export. If audio files without art work fine for you, try extracting the art or the audio in a third-party program before import. 
-[https://github.com/OpenShot/openshot-qt/issues/3043|issue3043]
+[https://github.com/OpenShot/openshot-qt/issues/3043 issue3043]
 
 ==='Timeline' Tutorial Popup Extends Off Bottom Edge Of Screen===
 For some users running OpenShot on smaller displays, the automatic positioning of the third Tutorial popup may cause it to extend off the bottom edge of the screen, making it impossible to hit the Next button and advance to the next step in the tutorial.
