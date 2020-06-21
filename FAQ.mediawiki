@@ -18,6 +18,16 @@ For some users running OpenShot on smaller displays, the automatic positioning o
 This [https://www.reddit.com/r/OpenShot/comments/g32m05/exporting_sections_and_frame_numbers/ tutorial] by Andrew Bullen explains how. 
 The frame number will simply be displayed in the interface in the next Openshot version. 
 
+===Imported video with a non-square Pixel Aspect Ratio gets distorted===
+Known bug
+<blockquote> <i>Ferdnyc wrote</i>
+Yeah, it looks like we're not applying the pixel aspect ratio to the imported video.
+Fortunately, there are two easy solutions to this:
+
+Since you're working with a 16:9 output profile, if you change the Scale mode of the video from "Best Fit" to "Stretch", OpenShot will automatically fit it to the output frame, which should make it the correct size.
+
+Or, you can correct it manually. A pixel aspect ratio of 64 : 45 works out to 64 ÷ 45 = 1.422222, so you can adjust the video's Scale X property to 1.4222 to give it the correct dimensions. (The Scale X control looks like it can't go higher than 1.00, but if you double-click on the slider it'll let you manually type in a value, and it'll accept larger numbers like 1.42.)</blockquote>
+[https://github.com/OpenShot/openshot-qt/issues/3117 issue3117]
 
 ===Can i use Mosaic screen with more then 4 clips?===
 Yes, take a loot at this tutorial by Andrew Bullen
