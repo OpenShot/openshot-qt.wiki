@@ -14,6 +14,13 @@ For some users running OpenShot on smaller displays, the automatic positioning o
 [https://github.com/OpenShot/openshot-qt/wiki/Workarounds-for-Known-Bugs Workarounds for Known Bugs
 ]
 
+===Add to timeline - add in files sorted filename===
+Q: Select images, click add to timeline. Add to timeline dialog appears but images not in same order as they where in project files window.
+A workaround: show them in "Details View" instead of "Thumbnails View", they are inserted in the correct order instead.
+[https://github.com/OpenShot/openshot-qt/issues/741 issue741]
+
+
+
 ===How can I export small clips? ===
 This [https://www.reddit.com/r/OpenShot/comments/g32m05/exporting_sections_and_frame_numbers/ tutorial] by Andrew Bullen explains how. 
 The frame number will simply be displayed in the interface in the next Openshot version. 
