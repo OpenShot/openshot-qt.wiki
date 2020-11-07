@@ -84,8 +84,8 @@ This is a combination of a limit of OpenShot to only support B-Font, and the lim
 ==Titles Font limitations==
 The Title editor uses SVG-based fonts. If they are not available, fonts may not be rendered, and titles can 'disappear'. 
 The templates use the Ubuntu and Bitstream Vera Sans Fonts. 
-It is recommended to install them if they are not available on your system. 
-<b>NB:</b><i> On Windows, make sure you install them as Administrator. (right mouse button, install for all users. Otherwise the font may show up, but will not work-. To verify, under Control Panel>Fonts, choose Properties to check if the install location is \Windows\fonts )</i>
+It is recommended to install them if they are not available on your system. </br>
+<b>NB:</b><i> On Windows, make sure you install them as Administrator. (Right mouse button, install for all users.) Otherwise the font may show up, but will not work-. To verify, under Control Panel>Fonts, choose Properties to check if the install location is \Windows\fonts )</i>
 
 While OpenShot allows you to choose a different font, not all fonts support SVG rendering. 
 PostScript Type 1 format is generally not supported. Please do a test before you create many titles in a custom font. 
