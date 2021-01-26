@@ -1,6 +1,6 @@
 The following tests and checks should be done on OpenShot Video Editor before each release. They should also be done on all supported operating systems (Linux, Mac, and Windows). This list of tests is designed to verify the basic features and behavior of OpenShot, and to ensure no major regressions have happened during a release cycle. Please download and use the following [Media Test Files](https://s3.amazonaws.com/releases.openshot.org/testing/openshot-testing.zip).
 
-[Test results](Test-Results:-Jan-26,-2021) for `develop` branch (1/26/2021)
+[Test results](Test-Results%3A-Jan-26%2C-2021) for `develop` branch (1/26/2021)
 
 Once all these tests have passed, we are **go for launch**! :rocket: 
 
