@@ -1,3 +1,9 @@
+# Current Release Blockers
+ - Alpha detection in videos is broken (due to premultiply alpha optimization)
+ - Emoji / SVG files are blurry, not being scaled/rasterized to screen size
+ - Upgrading from current stable build, displays Captions Editor dock
+ - Need to include current build info on launch (from distributed builders), such as build URL, name, date time released, openshot-qt, libopenshot and libopenshot-audio SHAs, CI pipeline, etc...
+
 # Daily Build Testing Plan
 ## Daily Build 6425
 ### Windows
