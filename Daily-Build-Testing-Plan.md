@@ -24,6 +24,14 @@ Once all these tests have passed, then the tested build is **a success**! :rocke
    - [ ] 2.12 - Add to Timeline: verify adding multiple clips to timeline works
    - [ ] 2.13 - Context menu: Time->Fast->2X (verify clip becomes shorter)
 
+## 3. Properties
+   - [ ] 3.1 - Hide properties dock, view clip properties
+   - [ ] 3.2 - Filter properties
+   - [ ] 3.3 - Select 2 clips and use property dropdown to select each clip
+   - [ ] 3.4 - Adjust scale_x, scale_y, location_x, location_y, alpha, and rotation
+   - [ ] 3.5 - Change waveform color property (verify color picker works)
+   - [ ] 3.6 - Remove selected clip when properties are visible
+
 ## 4. Effects
    - [ ] 4.1 - Filter effects
    - [ ] 4.2 - Drag and drop chromakey effect
