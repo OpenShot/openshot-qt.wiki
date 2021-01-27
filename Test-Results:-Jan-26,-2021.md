@@ -18,11 +18,20 @@ Pending...
 - [2.11] ⌃+⇳ and ⌘+⇳ do not change the Zoom level.
 - [4.3 ] Color picker does not allow selection outside Select a Color window.
 - [7.3 ] Basic editor window stays on top prohibiting easy access to Inkscape.
-- *Notes* - Cannot permanently turn off option for "Auto-Transform Selection" in Preferences.
+- *Note* - Cannot permanently turn off the option for "Auto-Transform Selection" in Preferences.
+- *Note* - Arrow keys will not move the playhead, but ⌘+Arrow Keys will move playhead to markers/keyframes.
+- *Note* - Remapping the Next Frame and Previous Frame keyboard shortcuts will more the playhead on the timeline.
 
 20210126 - macOS Big Sur
 
-- [1.1 ] 
+- [1.5 ] OpenShot crashed when previewing PNG, WAV, and MP4 clips.
+- [2.11] ⌃+⇳ and ⌘+⇳ do not change the Zoom level.
+- [4.3 ] Color picker does not allow selection outside Select a Color window.
+- [7.3 ] Basic editor window stays on top prohibiting easy access to Inkscape.
+- *Note* - Cannot permanently turn off the option for "Auto-Transform Selection" in Preferences.
+- *Note* - Once OpenShot crashes when loading an image sequence, it will not open the image sequence again without full uninstall.
+- *Note* - Arrow keys will not move the playhead, but ⌘+Arrow Keys will move playhead to markers/keyframes.
+- *Note* - Remapping the Next Frame and Previous Frame keyboard shortcuts will more the playhead on the timeline.
 
 ### Linux
 
