@@ -1,6 +1,6 @@
 # Current Release Blockers
  - :heavy_check_mark: ~~[Alpha detection in videos is broken (due to premultiply alpha optimization)](https://github.com/OpenShot/libopenshot/pull/609)~~ 
- - Emoji / SVG files are blurry, not being scaled/rasterized to screen size
+ - :heavy_check_mark: ~~[Emoji / SVG files are blurry, not being scaled/rasterized to screen size](https://github.com/OpenShot/libopenshot/pull/622)~~
  - Upgrading from current stable build, displays Captions Editor dock
  - Need to include current build info on launch (from distributed builders), such as build URL, name, date time released, openshot-qt, libopenshot and libopenshot-audio SHAs, CI pipeline, etc...
 
