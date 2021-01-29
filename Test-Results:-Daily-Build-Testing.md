@@ -3,6 +3,8 @@
  - :heavy_check_mark: ~~[Emoji / SVG files are blurry, not being scaled/rasterized to screen size](https://github.com/OpenShot/libopenshot/pull/622)~~
  - Upgrading from current stable build, displays Captions Editor dock
  - Need to include current build info on launch (from distributed builders), such as build URL, name, date time released, openshot-qt, libopenshot and libopenshot-audio SHAs, CI pipeline, etc...
+ - Effect icons need updating (replace with new logo)
+ - Updated translations and credits files
 
 # Daily Build Testing Plan
 ## Daily Build 6425
