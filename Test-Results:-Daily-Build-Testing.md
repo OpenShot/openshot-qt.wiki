@@ -1,10 +1,12 @@
 # Current Release Blockers
  - :heavy_check_mark: ~~[Alpha detection in videos is broken (due to premultiply alpha optimization)](https://github.com/OpenShot/libopenshot/pull/609)~~ 
  - :heavy_check_mark: ~~[Emoji / SVG files are blurry, not being scaled/rasterized to screen size](https://github.com/OpenShot/libopenshot/pull/622)~~
- - Upgrading from current stable build, displays Captions Editor dock
+ - :heavy_check_mark: ~~[Upgrading from current stable build, displays Captions Editor dock](https://github.com/OpenShot/openshot-qt/pull/4012)~~
  - :heavy_check_mark: ~~[Need to include current build info on launch (from distributed builders), such as build URL, name, date time released, openshot-qt, libopenshot and libopenshot-audio SHAs, CI pipeline, etc...](https://github.com/OpenShot/openshot-qt/pull/3993)~~
- - Effect icons need updating (replace with new logo)
+ - :heavy_check_mark: ~~[libopenshot is stuttering due to our Clip-Refactor branch a while ago](https://github.com/OpenShot/libopenshot/pull/638)~~
+ - :heavy_check_mark: ~~[Effect icons need updating (replace with new logo)](https://github.com/OpenShot/openshot-qt/pull/4012)~~
  - Updated translations and credits files
+
 
 # Daily Build Testing Plan
 ## Daily Build 6425
