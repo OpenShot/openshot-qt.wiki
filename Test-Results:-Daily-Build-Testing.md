@@ -9,6 +9,15 @@
 
 
 # Daily Build Testing Plan
+## Daily Build 6982
+### Windows
+
+20210316 - Microsoft Windows [Version 10.0.19042.867]
+
+- [2.4] Transition is automatically created, but the fade between clips does not work.
+
+
+
 ## Daily Build 6425
 ### Windows
 
