@@ -6,7 +6,7 @@
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Become-a-Developer">Become a Developer</a></li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Become-a-Translator">Become a Translator</a></li>
 </ul>
-<h3>2. Community</h3>
+<h3>2. Product</h3>
 <ul>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Daily-Build-Testing-Plan">Daily Build Testing Plan</a></li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Release-Testing-Plan">Release Testing Plan</a></li>
