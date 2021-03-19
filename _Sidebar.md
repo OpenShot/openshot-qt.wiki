@@ -1,3 +1,4 @@
+<h3><a href="https://github.com/OpenShot/openshot-qt/wiki">Home</a><h3>
 <h3>1. Community</h3>
 <ul>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Project-Goals">Project Goals</a></li>
