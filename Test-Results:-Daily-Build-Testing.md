@@ -16,7 +16,11 @@
 
 - [2.4] Transition is automatically created, but the fade between clips does not work.
 - [4.3] Chroma Key effect works but is not as effective as the Stable version.
+- *Note* - Choppy preview while editing even when using the same frame rate
 - *Note* - Unless a clip is selected, using the arrow keys moves the timeline to the left or right
+- *Note* - Cache does not stay configured.  I had to toggle it from Disk to Memory in Preferences
+- *Note* - Snapping is not as accurate as the Stable version unless you Zoom In
+
 
 ### macos
 
