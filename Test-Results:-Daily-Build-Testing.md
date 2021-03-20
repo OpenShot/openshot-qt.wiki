@@ -12,10 +12,13 @@
 ## Daily Build 6982
 ### Windows
 
-20210316 - Microsoft Windows [Version 10.0.19042.867]
+20210319 - Microsoft Windows [Version 10.0.19042.867]
 
 - [2.4] Transition is automatically created, but the fade between clips does not work.
+- [4.3] Chroma Key effect works but is not as effective as the Stable version.
+- *Note* - Unless a clip is selected, using the arrow keys moves the timeline to the left or right
 
+### macos
 
 
 ## Daily Build 6425
@@ -33,7 +36,7 @@ Pending...
 - [7.3 ] Basic editor window stays on top prohibiting easy access to Inkscape.
 - *Note* - Cannot permanently turn off the option for "Auto-Transform Selection" in Preferences.
 - *Note* - Arrow keys will not move the playhead, but ⌘+Arrow Keys will move playhead to markers/keyframes.
-- *Note* - Remapping the Next Frame and Previous Frame keyboard shortcuts will more the playhead on the timeline.
+- *Note* - Remapping the Next Frame and Previous Frame keyboard shortcuts will move the playhead on the timeline.
 
 20210126 - macOS Big Sur
 
