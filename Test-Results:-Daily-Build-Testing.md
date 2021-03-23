@@ -19,7 +19,7 @@
 - *Note* - Choppy preview while editing even when using the same frame rate
 - *Note* - Unless a clip is selected, using the arrow keys moves the timeline to the left or right
 - *Note* - Cache does not stay configured.  I had to toggle it from Disk to Memory in Preferences
-- *Note* - Snapping is not as accurate as the Stable version unless you Zoom In
+- *Note* - Snapping is not as accurate as the Stable version unless you Zoom In (Zoom at 5 to 15 seconds is not accurate, but zoom at 1 to 3 seconds works)
 
 
 ### macos
