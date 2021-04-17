@@ -165,7 +165,7 @@ The source code is divided up into the following folders.
 
 #### `xdg/`
 
-* This folder contains code icons and desktop launchers for Linux distros
+* This folder contains icons and desktop launchers for Linux distros
 
 ## Congratulations Developer!
 You have successfully compiled and launched OpenShot Video Editor! Now it's time to introduce yourself, so please shoot me an email at hello@openshot.org! You are also invited to join our Zulip chat room (similar to Slack but open-source), where we discuss the project daily with many of our contributors and developers. I can send you an invite if you are interested.
