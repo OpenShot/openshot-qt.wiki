@@ -127,6 +127,46 @@ If OpenShot launches at this point, congratulations, you now have a working loca
 which is running off your local source code! Try making some changes to the source code and re-launch
 OpenShot... you should now see your changes!
 
+### Folder Structure (openshot-qt)
+
+The source code is divided up into the following folders.
+
+#### `doc/`
+
+* This folder contains documentation and related files, such as logos and images required by the sphinx auto-generated documentation.
+
+#### `images/`
+
+* This folder contains all icons and images used in the user interface.
+
+#### `installer/`
+
+* This folder contains all packaging and installer related files, for each OS.
+
+#### `src/`
+
+* This folder contains all source code (*.py) used by openshot-qt.
+
+#### `src / classes/`
+
+* This folder holds most classes used by OpenShot, related to data structures, utility functions, etc...
+
+#### `src / timeline/`
+
+* This folder holds the timeline, and all timeline-related assets and code (HTML/CSS/AngularJS).
+
+#### `src / windows/`
+
+* This folder holds most of the UI rendering code, including views and models for each screen, and UI layouts.
+
+#### `src / tests/`
+
+* This folder contains all unit test code.
+
+#### `xdg/`
+
+* This folder contains code icons and desktop launchers for Linux distros
+
 ## Congratulations Developer!
 You have successfully compiled and launched OpenShot Video Editor! Now it's time to introduce yourself, so please shoot me an email at hello@openshot.org! You are also invited to join our Zulip chat room (similar to Slack but open-source), where we discuss the project daily with many of our contributors and developers. I can send you an invite if you are interested.
 
