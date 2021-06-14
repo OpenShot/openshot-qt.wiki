@@ -14,5 +14,4 @@
 	- To do this, simply delete `openshot-qt.log` and `libopenshot.log`
 ## Recreate the Issue
 7. Start OpenShot and reproduce the bug
-1. Drag the log files (As found in Step 1) into our Github issue or comment textbox.
-        - Note, this cannot be done when replying through email.
+1. Drag the log files (As found in Step 1) into our Github issue or comment textbox. **Note: This cannot be done when replying by email**.
