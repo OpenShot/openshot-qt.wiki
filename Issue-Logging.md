@@ -6,7 +6,7 @@
 ## Clear Old Log Info
 5. Open your openshot_qt folder.
 	-	Window users, find this foler at:
-		-	`\%userprofile%\.openshot_qt\`
+		-	`C:\Users\userName\.openshot_qt\`
 		
 	-	Linux and Mac users, find this folder at:
 		-	`/home/userName/.openshot_qt`
