@@ -58,6 +58,7 @@ unofficial Ubuntu repository, which has our software packages available to downl
                         libjsoncpp-dev \
                         libmagick++-dev \
                         libopenshot-audio-dev \
+                        libprotobuf-dev \
                         libswscale-dev \
                         libunittest++-dev \
                         libxcursor-dev \
@@ -66,6 +67,7 @@ unofficial Ubuntu repository, which has our software packages available to downl
                         libzmq3-dev \
                         pkg-config \
                         python3-dev \
+                        protobuf-compiler \
                         qtbase5-dev \
                         qtmultimedia5-dev \
                         swig
