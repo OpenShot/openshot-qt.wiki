@@ -9,5 +9,5 @@ You can also run this script to download the files (on Linux):
 ```
 wget -c https://raw.githubusercontent.com/AlexeyAB/darknet/master/cfg/yolov3.cfg -O ~/.openshot_qt/yolo/yolov3.cfg
 wget -c https://pjreddie.com/media/files/yolov3.weights -O ~/.openshot_qt/yolo/yolov3.weights
-wget -c https://www.upwork.com/messages/att/1287872047601733632 -O ~/.openshot_qt/yolo/obj.names
+wget -c https://raw.githubusercontent.com/pjreddie/darknet/master/data/coco.names -O ~/.openshot_qt/yolo/obj.names
 ```
