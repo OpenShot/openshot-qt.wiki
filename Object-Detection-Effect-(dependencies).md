@@ -4,7 +4,15 @@ In order to use the new Object Detection video effect, it requires a few files t
  - **yolov3.weights**: https://pjreddie.com/media/files/yolov3.weights
  - **obj.names**: https://www.upwork.com/messages/att/1287872047601733632
 
-You can also run these commands to download the files (on Linux):
+**Windows:** You can also run these commands to download the files
+
+```
+curl -o %HOMEPATH%/.openshot_qt/yolo/yolov3.cfg https://raw.githubusercontent.com/AlexeyAB/darknet/master/cfg/yolov3.cfg
+curl -o %HOMEPATH%/.openshot_qt/yolo/yolov3.weights https://pjreddie.com/media/files/yolov3.weights
+curl -o %HOMEPATH%/.openshot_qt/yolo/obj.names https://raw.githubusercontent.com/pjreddie/darknet/master/data/coco.names
+```
+
+**Linux:** You can also run these commands to download the files
 
 ```
 wget -c https://raw.githubusercontent.com/AlexeyAB/darknet/master/cfg/yolov3.cfg -O ~/.openshot_qt/yolo/yolov3.cfg
