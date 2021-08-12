@@ -14,7 +14,7 @@ curl -o %HOMEPATH%/.openshot_qt/yolo/yolov3.weights https://pjreddie.com/media/f
 curl -o %HOMEPATH%/.openshot_qt/yolo/obj.names https://raw.githubusercontent.com/pjreddie/darknet/master/data/coco.names
 ```
 
-**Linux:** You can also run these commands to download the files
+**Linux & Mac:** You can also run these commands to download the files
 
 ```
 wget -c https://raw.githubusercontent.com/AlexeyAB/darknet/master/cfg/yolov3.cfg -O ~/.openshot_qt/yolo/yolov3.cfg
