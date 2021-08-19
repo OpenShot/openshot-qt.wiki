@@ -1,5 +1,7 @@
 # New AI & Computer Vision Effects in OpenShot v2.6.0
 
+One of the most exciting new features to land in OpenShot is our new AI and Computer Vision effects. This page will be a living document, where we can collect useful information about how to best use these effects, and how these effects work.
+
 ### Stabilization 
 Provides a simple way to calculate camera shake/motion, and completely eliminate it. This might be one of the most requested features ever, and I’m very proud that it’s now included!
 
