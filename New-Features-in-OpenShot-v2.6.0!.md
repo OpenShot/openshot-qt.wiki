@@ -35,3 +35,4 @@ User Interface
 
 Properties
 * Crop Properties deprecated
+  Crop_Height, Crop_Width, Crop_X, and Crop_Y are removed from the Properties Table.  Use the Crop effect to adjust the Bottom, Left, Right, and Top sides of your image or video.
