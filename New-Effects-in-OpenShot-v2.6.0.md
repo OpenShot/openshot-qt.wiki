@@ -12,9 +12,9 @@ Provides a simple way to calculate camera shake/motion, and completely eliminate
 Allows you to draw a box around any element in the video, and we continue to track the coordinates of that object throughout each frame. Once calculated, we store/cache the motion and coordinates for super fast real-time video previews. This motion data can then be used in our animation system, attaching another clip to those coordinates.
 
 **Initialization Parameters**
- - Region: 
- - Tracker Type:
-    - KCF
+ - Region: A rectangle section of a video to use for motion tracking (i.e. draw a box around the thing you want to track)
+ - Tracker Type: These are different algorithms used by the motion tracking. 
+    - KCF (recommended)
     - MIL
     - BOOSTING
     - TLD
