@@ -9,6 +9,7 @@
 </ul>
 <h3>2. Product</h3>
 <ul>
+<li><a href="https://github.com/OpenShot/openshot-qt/wiki/New-Features-in-OpenShot-v2.6.0!">OpenShot v2.6.0 Release</a></li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Daily-Build-Testing-Plan">Daily Build Testing Plan</a></li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Release-Testing-Plan">Release Testing Plan</a></li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Release-Plan">Release Plan</a></li>
