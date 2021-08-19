@@ -1,7 +1,22 @@
 # Welcome to OpenShot Video Editor v2.6.0!
 
-## There are many new features in OpenShot v2.6.0.  This page documents the instructions on using them and answers many of the questions we receive.  This is a Work in Progress!
+<h2>There are many new features in OpenShot v2.6.0.  This page documents the instructions on using them and answers many of the questions we receive.<br>
+<br>This is a Work in Progress!</h2>
 
+### Highlights (TL;DR)
+
+* New Computer Vision and AI effects (motion tracking, object detection, stabilization)
+* Audio Effects (compressor, expander, distortion, delay, echo, noise, EQ, robot, whisper)
+* New Zoom Slider widget (a simple way to navigate around the timeline)
+* New Transform Tool (resize, rotate, move, origin point, shear, scale, zoom in/out)
+* Improved Snapping (while positioning, trimming, playhead)
+* New Caption video effect (rasterize captions on top of a video)
+* Audio Bug Fixes (more crackling/popping fixes)
+* FFmpeg 4 Support, Updated Blender Support, WebEngine + WebKit support
+* Parental keyframes (parent clips and keyframes)
+* Improved performance & stability (while rendering, ruler drawing, timeline zooming)
+
+***
 ### Main Window
 * Menu Bar
     * File Menu, Recent Projects, Clear Recent Projects -- Select this option to clear the Recent Projects list.
@@ -21,45 +36,62 @@
 
 ***
 ### User Interface
-* Zoom Slider
-* Ruler
+* Zoom Slider -- A simple way to navigate around the timeline.
+* Transform Tool -- A tool to resize, rotate, move, origin point, shear, scale, zoom in/out your clip.
+* Improved Snapping (while positioning, trimming, playhead)
+* Parental keyframes (parent clips and keyframes)
+
 
 ***
 ### Effects Tab
 Audio Effects
-* Noise
-* Delay
-* Echo
-* Distortion
-* Parametric EQ
-* Compressor
-* Expander
-* Robotization
-* Whisperization
+* Compressor -- reduce the volume of loud sounds or amplify quiet sounds
+* Delay -- adjust the synchronism between the audio and video track
+* Distortion -- alter the audio by clipping the signal
+* Echo -- a reflection of sound with a delay after the direct sound
+* Expander -- louder parts of audio becomes relatively louder and quieter parts becomes quieter
+* Noise -- random signal having equal intensity at different frequencies
+* Parametric EQ -- filter that allows you to adjust the volume level of a frequency in the audio track
+* Robotization -- transform the voice present in an audio track into a robotic voice effect
+* Whisperization -- transform the voice present in an audio track into a whispering voice effect
+
 
 Video Effects
-* Caption
-* Stabilizer
-* Tracker
-* Object Detector
+* Caption -- (See below)
+* Stabilizer -- Stabilization provides a simple way to calculate camera shake/motion and eliminate it. This might be one of the most requested features ever, and I’m very proud that it’s now included!
+* Tracker -- Tracker allows you to draw a box around any element in the video, and we continue to track the coordinates of that object throughout each frame. Once calculated, we store/cache the motion and coordinates for super fast real-time video previews. This motion data can then be used in our animation system, attaching another clip to those coordinates.
+* Object Detector -- Object Detection identifies all objects in a scene and allows you to draw boxes around certain types of objects (i.e., identify all the people in this scene, or identify all the cars in a scene), or add text labels above each object. You can also use this data in our animation system, attaching a clip to all objects of a certain type. This effect is still in beta (and requires downloading a few extra files for the AI model), but I went ahead and included it for your enjoyment. 
 
 ***
 ### Emojis Tab
-OpenShot v2.6.0 includes over 930 Open-source emojis for designers, developers, and everyone else! OpenMoji is an open-source project of the HfG Schwäbisch Gmünd by Benedikt Groß, Daniel Utz, 50+ students and external contributors.  Drag and drop the emojis to your timeline to scale and position them on your images and video!
+We have added nearly 1000 emojis from the great OpenMoji project. These are integrated into OpenShot and are super useful when learning and experimenting with a video editor for the first time. They can be used for simple animations, overlays and to add color and interest to various video editing projects. 
 
 ***
 ### Captions Tab
-You can now create subtitle text for your project using the Caption feature.
+We have added a new Caption effect, which can rasterize/render text onto your video in a prevalent format (VTT/SubRip). Once you copy/paste the subtitles into OpenShot, you can quickly adjust the font, colors, borders, background, margins, positioning, size, and even add a simple fade in/out animation. You can add text to your entire video with a few clicks and encode it into your final video export. You can also manually insert text at any playhead position, which makes inserting text very simple, even if you aren’t starting with a captions file. 
 
 ***
 ### Properties Table
 The following properties: `Crop Height`, `Crop Width`, `Crop_X`, and `Crop_Y`, are removed from the Properties Table.  Use the Crop effect to adjust the Bottom, Left, Right, and Top sides of your image or video.
 
 ***
-### Performance Enhancements
-* Faster Exporting
+### Bug Fixes and Feature Enhancements
+* Ability to Import *.osp Projects as Clips
+* WebEngine & WebKit Support
+* FFmpeg 4 Support
+* Faster timeline ruler rendering / more precision / super zoom!
+* Rotation improvements and EXIF metadata support
+* Updated Blender support
+* Faster file importing
 * Faster Displaying Waveform
 * New Export Formats supported
     * MKV (h.265)
     * MOV (mpeg2)
 * [BETA] Windows Support for QSV Exporting
+* FIXED: Incorrect PTS (blank first frame)
+* FIXED: More audio pops & crackles
+* FIXED: Audio division across frames
+* FIXED: Improved video caching
+* FIXED: Improved alpha video support
+* FIXED: Title editor font size fixes
+* FIXED: stdout/stderr redirection
