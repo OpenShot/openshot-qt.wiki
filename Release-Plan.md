@@ -105,6 +105,8 @@ It's time for some serious testing! Share the links to our new release candidate
 - [ ] 6.3 - Fix any bugs in release branch (and repeat these steps again)
 
 ## 7. Create Changelog 
+NOTE: Press the Deploy button on the openshot-qt GitLab CI build of the release branch
+
 This is currently a manual process, to copy all Git logs, and create a hand-cleaned version (for each repo), without all the noise of merging, similar commits, mistake commits, etc.... I also reorder the log in order of importance (at least based on my perception). These change logs are used in a few places (such as the GitHub release page and LaunchPad release page), and it's nice to have them done before moving forward with the release. Run the following commands to output the git log for each repo or download them from the release candidate artifacts on GitLab (`build/install-x64/share/*.log`):
 
 ```
