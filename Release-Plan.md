@@ -88,6 +88,11 @@ git push  [WAIT FOR EACH RELEASE BRANCH TO BUILD SUCCESSFULLY ON GITLAB, BEFORE 
 
 This will create and push a release branch to GitHub for each of our OpenShot repos. Our build servers will detect these new branches, and build libraries, package dependencies, and create installers for Linux, Mac, and Windows. It is VERY IMPORTANT that these release branches be pushed in the correct order (libopenshot-audio, libopenshot, and openshot-qt). Each branch consumes the GitLab artifacts from the previous one. These installers will be uploaded automatically to GitHub with the naming pattern: **OpenShot-v[VERSION]-release-candidate-[DATE]**, and will appear on https://www.openshot.org/download/ (under Daily Builds).
 
+NOTE: If `libopenshot-audio` or `libopenshot` does not have any changes, you can push the previous release tag directly to a new branch:
+```
+git checkout -b release-20210904 v0.2.1
+```
+
 - [ ] 5.0 - Bump version #s (on all 3 repos)
 - [ ] 5.1 - Create `release-DATE` branches (libopenshot-audio, libopenshot, and openshot-qt... IN THIS ORDER)
 - [ ] 5.2 - Verify version numbers updated
