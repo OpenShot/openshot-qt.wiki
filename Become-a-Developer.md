@@ -59,6 +59,7 @@ unofficial Ubuntu repository, which has our software packages available to downl
                         libmagick++-dev \
                         libopenshot-audio-dev \
                         libprotobuf-dev \
+                        libqt5svg5-dev \
                         libswscale-dev \
                         libunittest++-dev \
                         libxcursor-dev \
