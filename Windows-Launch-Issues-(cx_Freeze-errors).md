@@ -1,12 +1,12 @@
 Some Windows users experience issues when launching OpenShot Video Editor, specifically an error dialog which contains the title, **cx_Freeze: Python error in main script**. This almost always indicates that a required DLL needed by OpenShot is missing. 
 
-OpenShot is compatible with Windows 7, 8, and 10 (but not Windows XP). We also support both 32-bit and 64-bit versions of Windows (you can find both downloads on the [Windows download](https://www.openshot.org/download/) page). So, I would encourage you to first make sure you have installed the correct version of OpenShot (64-bit vs 32-bit) for your version of Windows.
+OpenShot is compatible with Windows 7 and later; versions earlier than 7 (e.g., Vista and XP) are not supported. OpenShot can run on both 32-bit and 64-bit versions of Windows (you can find both downloads on the [Windows download](https://www.openshot.org/download/) page), but we recommend that you first make sure you have installed the correct version of OpenShot (64-bit vs 32-bit) for your version of Windows.
 
 ![cx_Freeze error](https://s3.amazonaws.com/releases.openshot.org/wiki/cx_Freeze.png)
 
 ## Step 1: Windows Update
 
-First, I highly recommend you install any Windows Updates that are pending. Especially any updates related to Microsoft Visual C++ Redistributable packages. Restart your computer, and re-test OpenShot. If OpenShot still fails to launch, please continue this guide.
+First, we highly recommend you install any Windows Updates that are pending. Especially any updates related to Microsoft Visual C++ Redistributable packages. Restart your computer, and re-test OpenShot. If OpenShot still fails to launch, please continue this guide.
 
 ## Step 2: Microsoft Visual C++ Redistributable
 
@@ -18,7 +18,7 @@ For some reason, many Windows system contain the following file (installed by so
 
 ## Step 4: Disable Anti-Virus Software (temporarily)
 
-Next, we need to make sure your virus scanner / Windows defender is not blocking the installation of certain DLLs installed by OpenShot, or blocking certain DLLs from executing when launching OpenShot. Carefully disable your real-time virus scanning **temporarily**, re-install OpenShot, and attempt to launch OpenShot again. If this works, then you likely need to add some rules to your virus scanner to ignore OpenShot files. Re-enable your virus scanner. If this step doesn't help, please continue this guide.
+Next, we need to make sure your antivirus software (e.g., Microsoft Defender) is not blocking the installation of certain DLLs installed by OpenShot, or blocking certain DLLs from executing when launching OpenShot. Carefully disable real-time virus scanning **temporarily**, re-install OpenShot, and attempt to launch OpenShot again. If this works, then you likely need to add some rules to your virus scanner to ignore OpenShot files. Re-enable your virus scanner. If this step doesn't help, please continue this guide.
 
 ## Step 5: Dependency Walker
 
@@ -52,8 +52,11 @@ Another way to see which DLLs are loaded and potentially what is causing the cra
 
 ## Step 7: Create New Windows User
 
-Still no luck? My final recommendation is to create a new Windows users called "OpenShot User", and login to that Windows account/profile. Re-install OpenShot as this new user, and attempt to launch OpenShot. If this successfully launches, then most likely your other user has something corrupted in their profile.
+Still no luck? Our final recommendation is to create a new Windows users called "OpenShot User", and login to that Windows account/profile. Re-install OpenShot as this new user, and attempt to launch OpenShot. If this successfully launches, then most likely your other user has something corrupted in their profile.
+
+## Step 8: Elevation (Administrator privileges)
+In very rare cases, OpenShot may show a cx_Freeze error under standard user accounts even if the installation is fully complete and accurate. It is necessary to try running the program as an administrator to determine any difference. You will need to provide a password under UAC for any given admin account. If the program opens successfully, you will need to adjust compatibility settings, typically by right-clicking on the 'OpenShot Video Editor' icon on the desktop and going to 'Properties' > 'Compatibility' tab, and under 'Settings' selecting 'Run this program as an administrator'.
 
 ## Share Your Feedback
 
-If you successfully replace a missing file, or find a work-around to successfully launch OpenShot, please let me know what steps worked for you (so I can better improve the OpenShot installer and improve this Wiki guide): jonathan@openshot.org.
+If you successfully replace a missing file, or find a work-around to successfully launch OpenShot, please contact jonathan@openshot.org and reference which steps worked so we can better improve the OpenShot installer and improve this Wiki guide.
