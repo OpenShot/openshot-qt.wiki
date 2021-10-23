@@ -18,4 +18,5 @@
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/FAQ">FAQ</a></li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Third-Party-Tutorials-(WIP)">Third Party Tutorials (WIP)</a></li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Windows-Launch-Issues-(cx_Freeze-errors)">Windows Launch Issues</a></li>
+<li><a href="https://github.com/OpenShot/openshot-qt/wiki/Windows-Audio-Issues">Windows Audio Issues</a></li>
 </ul>
