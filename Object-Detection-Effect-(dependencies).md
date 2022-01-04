@@ -4,7 +4,8 @@ In order to use the new Object Detection video effect, it requires a few files t
 
  - **yolov3.cfg**: https://raw.githubusercontent.com/AlexeyAB/darknet/master/cfg/yolov3.cfg
  - **yolov3.weights**: https://pjreddie.com/media/files/yolov3.weights
- - **obj.names**: https://www.upwork.com/messages/att/1287872047601733632
+ - **obj.names**: https://raw.githubusercontent.com/pjreddie/darknet/master/data/coco.names<br>
+   *Rename coco.names to obj.names when you save the file to your hard drive.*
 
 **Windows:** You can also run these commands to download the files
 
