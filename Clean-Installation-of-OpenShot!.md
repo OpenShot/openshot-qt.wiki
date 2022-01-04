@@ -9,7 +9,7 @@ To do this please execute the following steps:
 * In Windows        - C:\Users\USERNAME\.openshot_qt\subfolders
 * In Linux and Mac  - /home/USERNAME/.openshot_qt\subfolders
 
-     Not:  You will find respective folders for the different custom files you may have created.
+     Note:  You will find respective folders for the different custom files you may have created.
 
 3.  Uninstall your current version.
 
