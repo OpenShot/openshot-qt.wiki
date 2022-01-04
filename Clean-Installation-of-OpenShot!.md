@@ -6,7 +6,7 @@ To do this please execute the following steps:
 
 2.  Ensure that you have a backup of any custom transitions, emojis, titles, etc.  These can be found at:
 
-* In Windows        - C:\Users\USERNAME\.openshot_qt\/subfolders/
+* In Windows        - C:\Users\USERNAME\.openshot_qt\subfolders
 * In Linux and Mac  - /home/USERNAME/.openshot_qt\subfolders
 
      Note:  You will find respective folders for the different custom files you may have created.
