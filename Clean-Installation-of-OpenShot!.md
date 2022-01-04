@@ -6,8 +6,8 @@ To do this please execute the following steps:
 
 2.  Ensure that you have a backup of any custom transitions, emojis, titles, etc.  These can be found at:
 
-In Windows        - C:\Users\(USERNAME)\.openshot_qt\_subfolders_
-In Linux and Mac  - /home/(USERNAME)/.openshot_qt\_subfolders_
+* In Windows        - C:\Users\(USERNAME)\.openshot_qt\_subfolders_
+* In Linux and Mac  - /home/(USERNAME)/.openshot_qt\_subfolders_
 
 You will find respective folders for the different custom files you may have created.
 
@@ -15,8 +15,8 @@ You will find respective folders for the different custom files you may have cre
 
 4.  Delete the .openshot_qt folder.
 
-In Windows        - C:\Users\(USERNAME)\.openshot_qt\
-In Linux and Mac  - /home/(USERNAME)/.openshot_qt
+* In Windows        - C:\Users\(USERNAME)\.openshot_qt\
+* In Linux and Mac  - /home/(USERNAME)/.openshot_qt
 
 5.  Download the desired version if not already downloaded.
 
