@@ -2,7 +2,7 @@ There are times when you need to perform a clean installation to eliminate possi
 
 To do this please execute the following steps:
 
-1.  Ensure that you document any customization you made in `Edit` -> `Preferences`.
+1.  Ensure that you document any customization you made in Edit | Preferences.
 
 2.  Ensure that you have a backup of any custom transitions, emojis, titles, etc.  These can be found at:
 
