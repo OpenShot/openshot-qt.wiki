@@ -15,8 +15,8 @@ To do this please execute the following steps:
         ◦ In Linux and Mac - ‘/home/USERNAME/.openshot_qt/’
 
     6. Download the desired version if not already downloaded.
-    • To download production version go to https://www.openshot.org/download/ and click on the Download v.X.X.X.
-    • To download a DEV version go to https://www.openshot.org/download/ and click on “Daily Builds”.  From here download the daily build you desire.  Do this only if instructed to do so OR want to find out if it resolves an existing bug/issue as the DEV versions are not fully tested.
+To download production version go to https://www.openshot.org/download/ and click on the Download v.X.X.X.
+To download a DEV version go to https://www.openshot.org/download/ and click on “Daily Builds”.  From here download the daily build you desire.  Do this only if instructed to do so OR want to find out if it resolves an existing bug/issue as the DEV versions are not fully tested.
     7.  Install OpenShot and start it.  Starting OpenShot will recreate the .openshot_qt folder and default settings.
     8.  Copy custom files back to their respective folders from step 2, if any.
     9.  Move your Recovery folder back to its respective location from step 3, if you choose to.
