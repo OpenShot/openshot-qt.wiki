@@ -21,9 +21,9 @@ To do this please execute the following steps:
 
 6. Download the desired version if not already downloaded.
 
-  1. Production download:  Go to https://www.openshot.org/download/ and click on the Download v.X.X.X.
+    1. Production download:  Go to https://www.openshot.org/download/ and click on the Download v.X.X.X.
 
-  1. "Daily Builds" download:  To download a DEV version go to https://www.openshot.org/download/ and click on “Daily Builds”.  From here download the daily build you desire.  Do this only if instructed to do so OR want to find out if it resolves an existing bug/issue as the DEV versions are not fully tested.
+    2. "Daily Builds" download:  To download a DEV version go to https://www.openshot.org/download/ and click on “Daily Builds”.  From here download the daily build you desire.  Do this only if instructed to do so OR want to find out if it resolves an existing bug/issue as the DEV versions are not fully tested.
 
 7. Install OpenShot and start it.  Starting OpenShot will recreate the .openshot_qt folder and default settings.
 
