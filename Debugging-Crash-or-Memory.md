@@ -19,20 +19,7 @@ gdb python3
 ```
 
 ### Find Heap addresses using GDB
-If you are looking to a
-### Dump all memory to 1 big file (and print alpha words in memory)
-NOTE: this is not usually very helpful, as most of our HEAP memory is large pixel arrays / large arrays of numbers. However, it is still an interesting technique.
-```
-(gdb) dump memory /home/USERNAME/output 0x565012e3a000 0x565072169000
-strings -10 /home/USERNAME/output     # analyze memory for strings 10+ chars
-```
-
-### Create core dump file
-If you want to create a core dump file using GDB, which allows you to snapshot the debug info and memory for a future analysis. For the debug symbols, use the associated EXE (for example, `openshot-example.exe` or `openshot-player.exe`)
-```
-(gdb) generate-core-file      # creates core dump file in working directory, i.e. ~/apps/libopenshot-git/cmake-build-debug/examples
-```
-nalyze the HEAP memory (perhaps curious what we are storing in the memory), use the following command to access the starting and ending memory address of the heap.
+If you are looking to a Analyze the HEAP memory (perhaps curious what we are storing in the memory), use the following command to access the starting and ending memory address of the heap.
 ```
 (gdb) info proc mappings     
       0x565012e3a000     0x565072169000 0x5f32f000        0x0 [heap]
@@ -50,8 +37,6 @@ If you want to create a core dump file using GDB, which allows you to snapshot t
 ```
 (gdb) generate-core-file      # creates core dump file in working directory, i.e. ~/apps/libopenshot-git/cmake-build-debug/examples
 ```
-
-
 
 ### Heap analysis: (pprof is renamed to google-pprof on some distros)
 PPROF_PATH=/usr/bin/google-pprof LD_PRELOAD="/usr/lib/x86_64-linux-gnu/libtcmalloc.so.4" HEAPCHECK=normal HEAP_CHECK_IDENTIFY_LEAKS=1 HEAP_CHECK_TEST_POINTER_ALIGNMENT=1 HEAP_CHECK_MAX_POINTER_OFFSET=-1 ./examples/openshot-example
