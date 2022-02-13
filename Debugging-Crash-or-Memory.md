@@ -53,6 +53,7 @@ google-pprof ./examples/openshot-example "/tmp/openshot-example.368411._main_-en
 ```
 google-pprof ./examples/openshot-example "/tmp/openshot-example.368411._main_-end.heap" --lines --heapcheck  --edgefraction=1e-10 --nodefraction=1e-10 --gv
 ```
+By utilizing one of these 2 charting techniques, you should be able to see where the most memory allocations are happening, and where the largest MB of allocations are happening.
 
 **Keywords:** libopenshot, memory, profiling, profile, debugging, heap, analysis, google-perf, gdb, freeze, seg fault, crash
 
