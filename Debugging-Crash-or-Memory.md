@@ -38,16 +38,21 @@ If you want to create a core dump file using GDB, which allows you to snapshot t
 (gdb) generate-core-file      # creates core dump file in working directory, i.e. ~/apps/libopenshot-git/cmake-build-debug/examples
 ```
 
-### Heap analysis: (pprof is renamed to google-pprof on some distros)
+### Heap analysis: 
+NOTE: The command `pprof` is replaced by `google-pprof` on some distros. You might need to replace some file paths in these commands to match your local distro paths. We can analyze the memory usage (**# of memory allocations** AND **total MB allocated**) using gperftools. We need to add the following prefix before our OpenShot executable. Run the executable with this prefix until a crash, or until the end of the program. This will hopefully generate a HUGE log file full of interesting analysis.
+```
 PPROF_PATH=/usr/bin/google-pprof LD_PRELOAD="/usr/lib/x86_64-linux-gnu/libtcmalloc.so.4" HEAPCHECK=normal HEAP_CHECK_IDENTIFY_LEAKS=1 HEAP_CHECK_TEST_POINTER_ALIGNMENT=1 HEAP_CHECK_MAX_POINTER_OFFSET=-1 ./examples/openshot-example
+```
 
-Chart by # of leaks (i.e. frequencey of memory leak)
+#### Chart by # of leaks (i.e. frequencey of memory leak)
+```
 google-pprof ./examples/openshot-example "/tmp/openshot-example.368411._main_-end.heap" --inuse_objects --lines --heapcheck  --edgefraction=1e-10 --nodefraction=1e-10 --gv
+```
 
-Chart by MB of leaks (i.e. Size of memory leak)
+#### Chart by MB of leaks (i.e. Size of memory leak)
+```
 google-pprof ./examples/openshot-example "/tmp/openshot-example.368411._main_-end.heap" --lines --heapcheck  --edgefraction=1e-10 --nodefraction=1e-10 --gv
-
-
+```
 
 **Keywords:** libopenshot, memory, profiling, profile, debugging, heap, analysis, google-perf, gdb, freeze, seg fault, crash
 
