@@ -1,3 +1,8 @@
-# Welcome to the **OpenShot Video Editor** wiki! 
+## Getting Started
 
-[OpenShot Video Editor](http://www.openshot.org) is an open-source project dedicated to delivering high quality video editing and animation solutions to the world. In the interest of fostering an open and welcoming environment, we as contributors and maintainers pledge to making participation in our project and our community a harassment-free experience for everyone. We encourage you to participate in our community, and **join us** in making OpenShot the very best it can be!
+The quickest way to get started using OpenShot is to download one of 
+our pre-built installers. On our download page, click the **Daily Builds** 
+button to view the latest, experimental builds, which are created for each 
+new commit to this repo.
+
+[https://www.openshot.org/download/](https://bit.ly/3Jj5joE)
