@@ -9,13 +9,13 @@ Before attaching a debugger, please download the **latest & greatest** version o
 The Windows version of OpenShot is compiled using an environment called MSYS2. In order to attach the GDB debugger to our executable, `openshot-qt.exe`, you must first install MSYS2. This step is only required once.
 
 1. Download & Install MSYS2: http://www.msys2.org/
-1. Run `MSYS2 MinGW64` terminal / command prompt (for example: `C:\msys64\msys2_shell.cmd`)
+1. Run `MSYS2 MinGW x64` command prompt (for example: `C:\msys64\msys2_shell.cmd -mingw64`)
 1. Update all packages (_Copy/Paste the following command_): `pacman -Syu`
 1. Install GDB debugger (_Copy/Paste the following command_): `pacman -S --needed --disable-download-timeout mingw-w64-x86_64-toolchain`
 
 ## Launch OpenShot with GDB Debugger
 
-1. Run `MSYS2 MinGW64` terminal / command prompt (for example: `C:\msys64\msys2_shell.cmd`)
+1. Run `MSYS2 MinGW x64` command prompt (for example: `C:\msys64\msys2_shell.cmd -mingw64`)
 1. Update the PATH (_Copy/Paste the following commands_):
 ```
 export PATH="/c/Program Files/OpenShot Video Editor/lib:$PATH"
