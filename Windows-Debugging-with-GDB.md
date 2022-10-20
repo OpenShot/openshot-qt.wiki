@@ -23,7 +23,7 @@ export PATH="/c/Program Files/OpenShot Video Editor/lib/PyQt5:$PATH"
 ```
 6. Load OpenShot into the GDB debugger (_Copy/Paste the following commands_):
 ```
-cd "/c/Program Files/OpenShot Video Editor/"
+cd "/c/Program Files/OpenShot Video Editor"/
 gdb openshot-qt.exe
 ```
 7. Launch OpenShot from GDB prompt (_Copy/Paste the following command_):
