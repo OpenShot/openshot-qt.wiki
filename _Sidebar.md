@@ -20,5 +20,5 @@
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Windows-Launch-Issues-(cx_Freeze-errors)">Windows Launch Issues</a></li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Windows-Audio-Issues">Windows Audio Issues</a></li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Windows-Debugging-with-GDB">Windows Debugging with GDB</a></li>
-<li><a href="https://github.com/OpenShot/openshot-qt/wiki/Advanced-Debugging-Crash-or-Memory">Advanced Debugging Crash/Memory</a></li>
+<li><a href="https://github.com/OpenShot/openshot-qt/wiki/Advanced-Debugging-Crash-or-Memory">Advanced Debugging | Profiling</a></li>
 </ul>
