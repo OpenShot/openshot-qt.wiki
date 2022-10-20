@@ -31,14 +31,14 @@ gdb openshot-qt.exe
 run
 ```
 
-## Generate Stack Trace (and other useful commands)
+## Print Stack Trace (and other useful GDB debugging commands)
 
-Once OpenShot has launched successfully with GDB attached, all you need to do is trigger a crash or freeze in OpenShot. When a crash occurs, switch back to the MSYS2 MinGW64 terminal and run one of the following commands (by typing it and pressing ENTER).
+Once OpenShot has launched successfully with GDB attached, all you need to do is trigger a crash or freeze in OpenShot. When a crash occurs, switch back to the MSYS2 MinGW64 terminal and run one of the following commands (by typing it and pressing ENTER). Usually, the first command to enter is `bt`, which stands for `backtrace`. More commands are listed below.
 
 ```
 (gdb) run            (launch openshot-qt.exe)
 (gdb) CTRL + C       (to manually break out   OR   wait for a crash / segmentation fault) 
 (gdb) bt             (Print stack trace for the current thread #)
 (gdb) info threads   (to view all threads, and what they are doing. Look for `__lll_lock_wait` for Mutex/deadlocks)
-(gdb) thread 35      (Switch to thread #)
+(gdb) thread 35      (Switch to thread #, for example thread 35)
 ```
