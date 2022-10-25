@@ -10,7 +10,7 @@ Once the OpenShot.pot file is updated, merge this change into the `develop` bran
 - [ ] 1.1 - Run the generate_translations.py script
 - [ ] 1.2 - Merge OpenShot.pot into `develop` branch
 - [ ] 1.3 - Manually upload OpenShot.pot to [LaunchPad](https://translations.launchpad.net/openshot/2.0/+translations-upload)
-- [ ] 1.4 - Manually [approve](https://translations.launchpad.net/openshot/2.0/+imports) OpenShot.pot upload 
+- [ ] 1.4 - Manually [approve](https://translations.launchpad.net/openshot/2.0/+imports) OpenShot.pot upload (click "edit" icon)
 - [ ] 1.5 - Verify new translatable strings appear on [LaunchPad](https://translations.launchpad.net/openshot/2.0/+translations)
 - [ ] 1.6 - Notify the community (Facebook, Blog post, E-mail launchpad-translators@lists.launchpad.net)
 
