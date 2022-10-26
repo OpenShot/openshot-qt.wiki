@@ -31,6 +31,25 @@ gdb openshot-qt.exe
 run
 ```
 
+## (Optional) OpenShot x86/32-bit with GDB Debugger
+
+1. Install x86 GDB debugger (_Copy/Paste the following command_): `pacman -S --needed base-devel mingw32/mingw-w64-i686-toolchain`
+1. Run `MSYS2 MinGW x86 / 32-bit` command prompt (for example: `C:\msys64\msys2_shell.cmd -mingw32`)
+1. Update the PATH for x86 (_Copy/Paste the following commands_):
+```
+export PATH="/c/Program Files (x86)/OpenShot Video Editor/lib:$PATH"
+export PATH="/c/Program Files (x86)/OpenShot Video Editor/lib/PyQt5:$PATH"
+```
+6. Load OpenShot into the x86 GDB debugger (_Copy/Paste the following commands_):
+```
+cd "/c/Program Files (x86)/OpenShot Video Editor"/
+gdb openshot-qt.exe
+```
+7. Launch OpenShot from x86 GDB prompt (_Copy/Paste the following command_):
+```
+run
+```
+
 ## Print Stack Trace (and other useful GDB debugging commands)
 
 Once OpenShot has launched successfully with GDB attached, all you need to do is trigger a crash or freeze in OpenShot. When a crash occurs, switch back to the MSYS2 MinGW64 terminal and run one of the following commands (by typing it and pressing ENTER). Usually, the first command to enter is `bt`, which stands for `backtrace`. More commands are listed below.
