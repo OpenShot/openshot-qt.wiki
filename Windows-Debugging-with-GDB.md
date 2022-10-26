@@ -13,7 +13,7 @@ The Windows version of OpenShot is compiled using an environment called MSYS2. I
 1. Update all packages (_Copy/Paste the following command_): `pacman -Syu`
 1. Install GDB debugger (_Copy/Paste the following command_): `pacman -S --needed --disable-download-timeout mingw-w64-x86_64-toolchain`
 
-## Launch OpenShot with GDB Debugger
+## Launch OpenShot with x64/64-bit GDB Debugger
 
 1. Run `MSYS2 MinGW x64` command prompt (for example: `C:\msys64\msys2_shell.cmd -mingw64`)
 1. Update the PATH (_Copy/Paste the following commands_):
