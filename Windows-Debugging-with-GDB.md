@@ -28,7 +28,7 @@ gdb openshot-qt.exe
 ```
 7. Launch OpenShot from GDB prompt (_Copy/Paste the following command_):
 ```
-run
+run --debug
 ```
 
 ## (Optional) OpenShot x86/32-bit with GDB Debugger
@@ -47,7 +47,7 @@ gdb openshot-qt.exe
 ```
 7. Launch OpenShot from x86 GDB prompt (_Copy/Paste the following command_):
 ```
-run
+run --debug
 ```
 
 ## Print Stack Trace (and other useful GDB debugging commands)
