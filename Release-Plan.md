@@ -62,6 +62,7 @@ OpenShot includes a small scaled copy of each image used in the UI (transitions,
 - [ ] 4.2 - Delete the old **user** image cache files: `~/.openshot_qt/cache/`
 - [ ] 4.3 - Run `python3 images/generate_cache.py` (this generates cache files at 2 resolutions for High DPI support)
 - [ ] 4.4 - Verify cache images are updated, and new ones are added to Git
+- [ ] 4.5 - Launch OpenShot, click on all tabs (transitions, effects, emojis) and view (titles, animated titles), and verify no cache icons appear in `~/.openshot_qt/cache/` 
 
 ## 5. Create Release Branches
 Now that we have verified all translations are updated and working correctly, we need to create a release branch for all 3 OpenShot Git repos (IN THIS ORDER: libopenshot-audio, libopenshot, and openshot-qt). Run the following commands for each Git repo folder (with the current date - YEAR-MONTH-DAY):
