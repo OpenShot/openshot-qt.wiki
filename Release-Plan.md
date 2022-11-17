@@ -58,11 +58,10 @@ If any errors are reported, [fix them](https://translations.launchpad.net/opensh
 ## 4. Update Icon/Image Cache
 OpenShot includes a small scaled copy of each image used in the UI (transitions, effects, titles, blender animations), and before a release we need to update those so they correctly reflect our latest image and icon assets. 
 
-- [ ] 4.1 - Delete the old image cache files: `/src/images/cache/`
+- [ ] 4.1 - Delete the old image cache files: `/src/images/cache/*`
 - [ ] 4.2 - Delete the old **user** image cache files: `~/.openshot_qt/cache/`
-- [ ] 4.3 - Launch OpenShot with no cache files (it will re-generate new ones)
-- [ ] 4.4 - Click on `transitions`, `effects`, `titles`, and `animated titles`, to ensure they are all re-generated, and look correct.
-- [ ] 4.5 - Copy all cached files from `~/.openshot_qt/cache/` to `/src/images/cache/`, and commit the changed files.
+- [ ] 4.3 - Run `python3 images/generate_cache.py` (this generates cache files at 2 resolutions for High DPI support)
+- [ ] 4.4 - Verify cache images are updated, and new ones are added to Git
 
 ## 5. Create Release Branches
 Now that we have verified all translations are updated and working correctly, we need to create a release branch for all 3 OpenShot Git repos (IN THIS ORDER: libopenshot-audio, libopenshot, and openshot-qt). Run the following commands for each Git repo folder (with the current date - YEAR-MONTH-DAY):
