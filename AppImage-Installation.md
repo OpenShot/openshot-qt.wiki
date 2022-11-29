@@ -1,7 +1,24 @@
-AppImage Installation Guide
----
+# AppImage Installation Guide
 
 OpenShot is officially distributed on Linux as an **AppImage** (and also as a [PPA](https://www.openshot.org/ppa/)). This document will assist with downloading, installing, running, and uninstalling the OpenShot AppImage. The key idea of the AppImage format is one app = one file. Every AppImage contains an app and all the files the app needs to run. In other words, each AppImage has no dependencies other than what is included in the targeted base operating system(s). [Learn more](https://appimage.org/) about the AppImage project.
+
+## 1. Download the AppImage
+
+Grab the latest [daily build](https://www.openshot.org/download/#daily) from the official OpenShot website.
+
+## 2. Set Permissions
+
+Right click on the AppImage file, view the permissions, and mark it as **Executable**. Or open a terminal and type: 
+```
+$ chmod a+x OpenShot*.AppImage
+```
+
+## 3. Manually Launch
+
+Right click on the AppImage file, and choose **Execute** or **Run**. Or open a terminal and type:
+```
+$ ./OpenShot*.AppImage
+```
 
 ![AppImageLauncher-OpenShot](https://user-images.githubusercontent.com/5551883/204646089-86aa1ac4-2c50-43ab-9988-308b6d40af42.png)
 
