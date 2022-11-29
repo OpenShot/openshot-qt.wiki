@@ -10,6 +10,8 @@ Grab the latest [daily build](https://www.openshot.org/download/#daily) from the
 
 ## Set Permissions
 
+![linux-appimage-permissions](https://user-images.githubusercontent.com/5551883/204652076-19a56dd7-5c3d-46fb-87ba-510bc52d7fb8.jpg)
+
 Right click on the AppImage file, view the permissions, and mark it as **Executable**. Or open a terminal and type: 
 ```
 $ chmod a+x OpenShot*.AppImage
