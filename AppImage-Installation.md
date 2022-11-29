@@ -6,13 +6,16 @@ The key idea of the AppImage format is _one app = one file_. Every AppImage cont
 
 ## Download the AppImage
 
-Grab the latest [daily build](https://www.openshot.org/download/#daily) from the official OpenShot website.
+Grab the [latest build](https://www.openshot.org/download/#daily) from the official OpenShot website.
+
+![Download-OpenShot-Arrows](https://user-images.githubusercontent.com/5551883/204656251-f79f1f5d-35a3-4a60-9208-9352519e42c5.png)
 
 ## Set Permissions
+Right click on the AppImage file, view the permissions, and mark it as **Executable**.
 
 ![linux-appimage-permissions](https://user-images.githubusercontent.com/5551883/204652076-19a56dd7-5c3d-46fb-87ba-510bc52d7fb8.jpg)
 
-Right click on the AppImage file, view the permissions, and mark it as **Executable**. Or open a terminal and type: 
+Or open a terminal and type: 
 ```
 $ chmod a+x OpenShot*.AppImage
 ```
