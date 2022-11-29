@@ -1,6 +1,8 @@
 # AppImage Installation Guide
 
-OpenShot is officially distributed on Linux as an **AppImage** (and also as a [PPA](https://www.openshot.org/ppa/)). This document will assist with downloading, installing, running, and uninstalling the OpenShot AppImage. The key idea of the AppImage format is one app = one file. Every AppImage contains an app and all the files the app needs to run. In other words, each AppImage has no dependencies other than what is included in the targeted base operating system(s). [Learn more](https://appimage.org/) about the AppImage project.
+OpenShot is officially distributed on Linux as an **AppImage** (and also as a [PPA](https://www.openshot.org/ppa/)). This document will assist with downloading, installing, running, and uninstalling the OpenShot AppImage. 
+
+The key idea of the AppImage format is one app = one file. Every AppImage contains an app and all the files the app needs to run. In other words, each AppImage has no dependencies other than what is included in the targeted base operating system(s). [Learn more](https://appimage.org/) about the AppImage project.
 
 ## Download the AppImage
 
