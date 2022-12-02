@@ -20,4 +20,7 @@ Both Blender and Inkscape can be installed on Windows by downloading their offic
 - [Blender Download (for Windows)](https://www.blender.org/download/)
 - [Inkscape Dowlnoad (for Windows)](https://inkscape.org/release/)
 
-Once installed, open up the OpenShot `Preferences` and click the `Browse` button next to each one.
+Once installed, open up the OpenShot `Preferences` and click the `Browse` button next to each one. Each folder (usually located in `C:\Program Files\...`, should have an `.exe` which you need to choose:
+
+- Blender: `C:\Program Files\Blender\blender.exe`
+- Inkscape: `C:\Program Files\Inkscape\inkscape.exe`
