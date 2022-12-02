@@ -11,7 +11,7 @@ sudo apt install blender
 sudo apt install inkscape
 ```
 
-Note: Using the `apt` versions might not be the latest versions, but they should be relatively recent, and fully compatible with OpenShot.
+_Note: Using the `apt` versions might not be the latest versions, but they should be relatively recent, and fully compatible with OpenShot._
 
 ## Windows 10+
 
