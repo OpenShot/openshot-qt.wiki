@@ -24,3 +24,5 @@ Once installed, open up the OpenShot `Preferences` and click the `Browse` button
 
 - Blender: `C:\Program Files\Blender\blender.exe`
 - Inkscape: `C:\Program Files\Inkscape\inkscape.exe`
+
+![Windows-OpenShot-Preferences-Browse](https://user-images.githubusercontent.com/5551883/205409808-d6a6a894-b5d3-44cf-b5e8-c9b86cf23b58.png)
