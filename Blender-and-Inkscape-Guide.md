@@ -12,7 +12,9 @@ sudo apt install blender inkscape
 
 ## Windows 10+
 
-Both Blender and Inkscape can be installed on Windows by downloading installers:
+Both Blender and Inkscape can be installed on Windows by downloading their official Windows installers:
 
 - [Blender Download (for Windows)](https://www.blender.org/download/)
 - [Inkscape Dowlnoad (for Windows)](https://inkscape.org/release/)
+
+Once installed, open up the OpenShot `Preferences` and click the `Browse` button next to each one.
