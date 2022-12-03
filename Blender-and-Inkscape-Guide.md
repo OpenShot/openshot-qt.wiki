@@ -26,3 +26,15 @@ Once installed, open up the OpenShot `Preferences` and click the `Browse` button
 - Inkscape: `C:\Program Files\Inkscape\inkscape.exe`
 
 ![Windows-OpenShot-Preferences-Browse](https://user-images.githubusercontent.com/5551883/205409808-d6a6a894-b5d3-44cf-b5e8-c9b86cf23b58.png)
+
+## Mac OS
+
+Both Blender and Inkscape can be installed on Mac OS by downloading their official Mac `*.DMG` installers:
+
+- [Blender Download (for Mac)](https://www.blender.org/download/)
+- [Inkscape Dowlnoad (for Mac)](https://inkscape.org/release/)
+
+Once installed, open up the OpenShot `Preferences` and click the `Browse` button next to each one. Each folder (usually located in `\Applications`) is an installed App bundle. NOTE: If Inkscape is not compatible with your version of Mac OS, it can also be installed using `brew install inkscape` (See https://formulae.brew.sh/cask/inkscape).
+
+![Mac-OpenShot-Preferences-Browse](https://user-images.githubusercontent.com/5551883/205411362-8d058cb3-ce40-4670-ace0-53973d591bf7.png)
+
