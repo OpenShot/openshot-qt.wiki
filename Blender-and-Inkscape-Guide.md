@@ -34,7 +34,7 @@ Both Blender and Inkscape can be installed on Mac OS by downloading their offici
 - [Blender Download (for Mac)](https://www.blender.org/download/)
 - [Inkscape Dowlnoad (for Mac)](https://inkscape.org/release/)
 
-Once installed, open up the OpenShot `Preferences` and click the `Browse` button next to each one. Each folder (usually located in `/Applications`) is an installed App bundle. NOTE: If Inkscape is not compatible with your version of Mac OS, it can also be installed using `brew install inkscape` (See https://formulae.brew.sh/cask/inkscape).
+Once installed, open up the OpenShot `Preferences` and click the `Browse` button next to each one. Each folder (usually located in `/Applications`) is an installed App bundle. NOTE: If Inkscape is not compatible with your version of Mac OS, it can also be installed using `brew install inkscape` (See https://formulae.brew.sh/cask/inkscape). If you use the `brew` version of Inkscape, simple enter `inkscape` in the OpenShot Preferences for the path... it does not need a full path.
 
 ![Mac-OpenShot-Preferences-Browse](https://user-images.githubusercontent.com/5551883/205411362-8d058cb3-ce40-4670-ace0-53973d591bf7.png)
 
