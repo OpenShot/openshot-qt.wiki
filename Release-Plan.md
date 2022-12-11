@@ -194,9 +194,10 @@ cd openshot-packaging
 
 # Libopenshot-audio Packaging
 cd libopenshot-audio/debian
-dch -i          # Add a new revision at the top of the Debian changelog file
-nano control    # Update SO and Replaces sections
+dch -i          # COPY / PASTE the new revision at the top of the Debian changelog file
+nano control    # Update SO  AND  Replaces sections
 git mv libopenshot-audio[OLD-SO].install libopenshot-audio[NEW-SO].install
+grep "libopenshot-audio[OLD-SO]" *    # Look for any old references
 git add changelog control
 git status      # Verify all files are staged for commit
 git commit -m 'New upstream release of libopenshot-audio for [VERSION]'
@@ -204,9 +205,10 @@ git push launchpad
 
 # Libopenshot Packaging
 cd libopenshot/debian
-dch -i          # Add a new revision at the top of the Debian changelog file
-nano control    # Update SO and Replaces sections
+dch -i          # COPY / PASTE the new revision at the top of the Debian changelog file
+nano control    # Update SO  AND  Replaces sections
 git mv libopenshot[OLD-SO].install libopenshot[NEW-SO].install
+grep "libopenshot[OLD-SO]" *    # Look for any old references
 git add changelog control
 git status      # Verify all files are staged for commit
 git commit -m 'New upstream release of libopenshot for [VERSION]'
@@ -214,7 +216,7 @@ git push launchpad
 
 # Openshot-qt Packaging
 cd openshot-qt/debian
-dch -i          # Add a new revision at the top of the Debian changelog file
+dch -i          # COPY / PASTE the new revision at the top of the Debian changelog file
 nano control    # Check if any changes are needed
 git add changelog control
 git status      # Verify all files are staged for commit
