@@ -110,20 +110,31 @@ It's time for some serious testing! Share the links to our new release candidate
 - [ ] 6.2 - Run **testing plan** successfully on all 3 OSes (Linux, Mac, and Windows)
 - [ ] 6.3 - Fix any bugs in release branch (and repeat these steps again)
 
-## 7. Create Changelog 
-NOTE: Press the Deploy button on the openshot-qt GitLab CI build of the release branch
+## 7. Deployment of Release Candidate (and Release Notes)
 
-This is currently a manual process, to copy all Git logs, and create a hand-cleaned version (for each repo), without all the noise of merging, similar commits, mistake commits, etc.... I also reorder the log in order of importance (at least based on my perception). These change logs are used in a few places (such as the GitHub release page and LaunchPad release page), and it's nice to have them done before moving forward with the release. Run the following commands to output the git log for each repo or download them from the release candidate artifacts on GitLab (`build/install-x64/share/*.log`):
+Now that we have verified and tested the release candidate, it is time to generate the release notes and GitHub tags & pre-releases. This step will create "version" tags for each repository, so it's important this step comes after testing. If more changes are committed after this step, you will need to delete the GitHub pre-releases and tags before deploying again (in order for our automatic changelog logic to include the correct commits inside the About `OpenShot->Changelog` dialog, and on our GitHub pre-release pages).
+
+![OpenShot-GitLab-Pipeline](https://user-images.githubusercontent.com/5551883/206917420-fc8aecc4-2521-4ac0-87f1-029f582c9981.png)
+
+Press the **Deployer button** on the `openshot-qt` GitLab CI build of the release branch. This will do the following things:
+- Parse and format all changelogs (from the current release candidate build)
+- Create a "version" tag for each repository
+- Create a "pre-release" for each repository (UNRElEASED)
+  - Automatically add the changelog in the body of each pre-release page
+- Create a "pre-release" Blog post on openshot.org (UNPUBLISHED)
+  - Automatically add the changelog in the body of the blog post
+
+Now comes a manual process, to filter through the changelogs, looking for the most significant changes, and adding them to the "Highlights & Features" bullets under each GitHub pre-release page. Reorder these highlights, based on perceived importance, most important at the top, to least important at the bottom.
 
 ```
+# Manual command to create the changelog files (if you are not using GitLab CI)
 cd [GIT REPO FOLDER]
 git log $(git describe --tags --abbrev=0)..HEAD --oneline --pretty=format:"%C(auto,yellow)%h%C(auto,magenta)% %C(auto,blue)%>(12,trunc)%ad %C(auto,green)%<(25,trunc)%aN%C(auto,reset)%s%C(auto,red)% gD% D" --date=short > "[GIT REPO FOLDER].log"
 ```
 
-- [ ] 7.1 - Run script to generate change log files for each repo
-- [ ] 7.2 - Manually remove noise and duplicate entries
-- [ ] 7.3 - Re-order based on perceived importance
-- [ ] 7.4 - Save these files and place them in a safe place (we'll need them soon)
+- [ ] 7.1 - Click "Deployer" button on GitLab CI for the release branch
+- [ ] 7.2 - Manually review changelogs and create "highlights" for each GitHub pre-release
+- [ ] 7.3 - Update pre-release blog post with all "highlights" as well
 
 ## 8. Merge Pull Requests (to master)
 Now that we have verified our release candidate has successfully passed our testing plan on all 3 OSes, it is time for the **moment of truth**! It is time to merge our `release` branch PRs into our `master` branch. Once this has been done, our build servers will detect that the `master` branches have been updated, and will prepare the final builds, dependencies, and installers. A new [**Release**](https://github.com/OpenShot/openshot-qt/releases) will also be created on GitHub, which will contain all the installers just created. Once completed, each installer should be downloaded and verified, to be sure nothing was interrupted during the upload. These installers do not automatically appear on https://www.openshot.org/download/ (this will happen at a later time).
