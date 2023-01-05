@@ -27,6 +27,13 @@ Right click on the AppImage file, and choose **Execute** or **Run**. Or open a t
 $ ./OpenShot*.AppImage
 ```
 
+## If Unable to Launch AppImage
+Please verify that the `libfuse2` library is installed, which is required to mount and read an AppImage. On newer versions of Ubuntu (i.e. 22.04+), libfuse2 is not installed by default.
+
+```
+sudo apt install libfuse2
+```
+
 ## Install Launcher
 
 If you plan on using OpenShot often, you will probably want an integrated launcher for our AppImage. We recommend using [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher), which is the officially supported way to launch (and manage) AppImage files on your Linux desktop. If you are on a Debian-based distro (Ubuntu, Mint, etc...), there is an official [AppImageLauncher PPA](https://launchpad.net/~appimagelauncher-team/+archive/ubuntu/stable):
