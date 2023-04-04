@@ -51,7 +51,7 @@ unofficial Ubuntu repository, which has our software packages available to downl
                         libavdevice-dev \
                         libavfilter-dev \
                         libavformat-dev \
-                        libavresample-dev \
+                        libswresample-dev \
                         libavutil-dev \
                         libfdk-aac-dev \
                         libfreetype6-dev \
