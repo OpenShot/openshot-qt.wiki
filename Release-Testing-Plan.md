@@ -1,7 +1,8 @@
 The following tests and checks should be done on OpenShot Video Editor before each release. They should also be done on all supported operating systems (Linux, Mac, and Windows). This list of tests is designed to verify the basic features and behavior of OpenShot, and to ensure no major regressions have happened during a release cycle. Please download and use the following [Media Test Files](https://s3.amazonaws.com/releases.openshot.org/testing/openshot-testing.zip).
 
-Google Form (Submit your release testing results online):
-https://forms.gle/uXPncHxk49ghW5Sf6
+Google Forms (Submit your release testing results online):
+- v3.1.1: https://forms.gle/sCVDWbq3fGJ7hSqJ9
+- v3.1.0: https://forms.gle/uXPncHxk49ghW5Sf6
 
 Once all these tests have passed, we are **go for launch**! :rocket: 
 
