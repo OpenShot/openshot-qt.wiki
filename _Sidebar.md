@@ -19,6 +19,7 @@
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/AppImage-Installation">AppImage Installation</li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Blender-and-Inkscape-Guide">Blender & Inkscape Guide</li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Missing-File-Prompt">Missing File Prompt</li>
+<li><a href="https://github.com/OpenShot/openshot-qt/wiki/OpenShot-UI-too-large">OpenShot UI too large</li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Third-Party-Tutorials-(WIP)">Third Party Tutorials (WIP)</a></li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Windows-Launch-Issues-(cx_Freeze-errors)">Windows Launch Issues</a></li>
 <li><a href="https://github.com/OpenShot/openshot-qt/wiki/Windows-Audio-Issues">Windows Audio Issues</a></li>
