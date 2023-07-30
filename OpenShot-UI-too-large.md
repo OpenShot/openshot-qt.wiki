@@ -1,6 +1,10 @@
 On some computers, especially laptops with small screens with high resolutions, OpenShot's user interface needs to be smaller to fit the screen. There are only two tracks at the bottom, the preview window takes up half the right side, and the Project Files list uses up the remaining available window space.
 
+## Microsoft Windows  
+
 Our developers addressed the UI scaling issue in our [latest Daily Builds](https://www.openshot.org/download/#daily), although you might still notice that Docks appear oversized for your screen. I have attached a file you can unzip and transfer to your `C:\Program Files\OpenShot Video Editor` folder. You can replace the existing file with the one from the ZIP archive. To initiate OpenShot, execute the launch-win.bat file by double-clicking the file or creating a shortcut on your desktop or in the Startup menu.
+
+**NOTE**: Modifying launch-win.bat in your `C:\Program Files\OpenShot Video Editor` folder requires administrative privileges. You can extract the zip file to a temporary location (your Downloads or Desktop folder) the copy the script to the `C:\Program Files\OpenShot Video Editor` folder. If you want to edit the existing file, you can run Notepad or your favorite text editor as an Administrator to save the changes you make to the file.
 
 The launch-win.bat file contains the following code:
 
