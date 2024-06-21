@@ -49,7 +49,7 @@ Once all these tests have passed, we are **go for launch**! :rocket:
 ## 4. Effects
    - [ ] 4.1 - Filter effects
    - [ ] 4.2 - Drag and drop chromakey effect
-   - [ ] 4.3 - Adjust color and fuzz, and verify color is removed
+   - [ ] 4.3 - Adjust color and threshold, and verify color is removed
    - [ ] 4.4 - Drag and drop bars effect
    - [ ] 4.5 - Adjust top, bottom, left, and right sides of bars
    - [ ] 4.6 - Toggle between 2 effects on 1 clip (properties dropdown)
