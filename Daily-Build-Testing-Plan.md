@@ -35,7 +35,7 @@ Once all these tests have passed, then the tested build is **a success**! :rocke
 ## 4. Effects
    - [ ] 4.1 - Filter effects
    - [ ] 4.2 - Drag and drop chromakey effect
-   - [ ] 4.3 - Adjust color and fuzz, and verify color is removed
+   - [ ] 4.3 - Adjust color and threshold, and verify color is removed
    - [ ] 4.4 - Adjust top, bottom, left, and right sides of bars
    - [ ] 4.5 - Remove selected effect, verify effect removal in preview
    - [ ] 4.6 - Add a common transition (i.e. Circle Out To In) and verify transition covers entire image
