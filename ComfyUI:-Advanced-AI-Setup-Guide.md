@@ -1,6 +1,6 @@
 ## Overview
 
-This guide sets up **ComfyUI as an AI server for OpenShot** on Ubuntu 24.04.
+This guide sets up **ComfyUI as an AI server for OpenShot** on Ubuntu 24.04. This is intended as a step by step installation guide. To learn more you can also view our [user-guide](https://cdn.openshot.org/static/files/user-guide/ai.html#).
 
 ---
 
