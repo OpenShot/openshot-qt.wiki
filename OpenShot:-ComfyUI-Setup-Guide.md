@@ -1,5 +1,3 @@
-# OpenShot: ComfyUI Setup Guide
-
 ## Overview
 
 This guide sets up **ComfyUI as an AI server for OpenShot** on Ubuntu 24.04.
