@@ -42,7 +42,7 @@ Recommended:
 
 ---
 
-# 1. Update Base System
+## 1. Update Base System
 
 ```bash
 sudo apt update
@@ -56,7 +56,7 @@ sudo apt install -y git wget curl unzip aria2 ffmpeg \
 
 ---
 
-# 2. Install NVIDIA Driver
+## 2. Install NVIDIA Driver
 
 ```bash
 sudo apt install -y ubuntu-drivers-common
@@ -73,7 +73,7 @@ sudo reboot
 
 ---
 
-# 3. Verify GPU
+## 3. Verify GPU
 
 ```bash
 nvidia-smi
@@ -81,7 +81,7 @@ nvidia-smi
 
 ---
 
-# 4. Install ComfyUI
+## 4. Install ComfyUI
 
 ```bash
 cd ~
@@ -104,7 +104,7 @@ pip install -r requirements.txt
 
 ---
 
-# 5. Verify PyTorch CUDA Support
+## 5. Verify PyTorch CUDA Support
 
 ```bash
 python -c "import torch; print(torch.cuda.is_available())"
@@ -125,7 +125,7 @@ python -c "import torch; print(torch.cuda.is_available())"
 
 ---
 
-# 6. Install Custom Nodes
+## 6. Install Custom Nodes
 
 - comfyui_controlnet_aux
 - ComfyUI-Frame-Interpolation
@@ -174,15 +174,15 @@ python -c "import sam2; print('sam2 import OK')"
 
 ---
 
-# 7. Download / Place Models
+## 7. Download / Place Models
 
-## 7.1 Set your Hugging Face token
+### 7.1 Set your Hugging Face token
 
 ```bash
 export HF_TOKEN="YOUR_HF_TOKEN"
 ```
 
-## 7.2 Install the Hugging Face CLI
+### 7.2 Install the Hugging Face CLI
 
 ```bash
 cd ~/ComfyUI
@@ -191,7 +191,7 @@ source venv/bin/activate
 pip install -U "huggingface_hub[cli]"
 ```
 
-## 7.3 Create model folders
+### 7.3 Create model folders
 
 ```bash
 cd ~/ComfyUI
@@ -209,7 +209,7 @@ mkdir -p models/VLM/transnetv2-pytorch-weights
 mkdir -p custom_nodes/ComfyUI-Frame-Interpolation/ckpts/rife
 ```
 
-## 7.4 Download the models
+### 7.4 Download the models
 
 ```bash
 cd ~/ComfyUI
@@ -263,7 +263,7 @@ hf download ByteDance/shot2story transnetv2-pytorch-weights.pth --local-dir ~/Co
 
 ---
 
-# 8. Launch ComfyUI
+## 8. Launch ComfyUI
 
 ```bash
 cd ~/ComfyUI
@@ -273,7 +273,7 @@ python main.py --listen 0.0.0.0 --port 8188
 
 ---
 
-# 9. Run ComfyUI under Supervisor
+## 9. Run ComfyUI under Supervisor
 
 ```bash
 sudo apt install -y supervisor
@@ -310,9 +310,24 @@ sudo tail -n 200 /var/log/comfyui.err.log
 
 ---
 
-# Final Check
+## Final Check
 
 - open `http://SERVER_IP:8188`
 - confirm the custom nodes load without errors
 - test a simple workflow in the browser first
 - then point `OpenShot Preferences->Advanced` at the server URL (`http://SERVER_IP:8188`) and click `Check`
+
+## Thanks / Upstream Projects
+
+A big thank you to the maintainers, contributors, and researchers behind the open-source repos and model releases used by OpenShot-ComfyUI.
+
+Core upstream repos used by these nodes:
+
+* [`facebookresearch/sam2`](https://github.com/facebookresearch/sam2)
+* [`IDEA-Research/GroundingDINO`](https://github.com/IDEA-Research/GroundingDINO)
+* [`soCzech/TransNetV2`](https://github.com/soCzech/TransNetV2)
+* [`transnetv2-pytorch`](https://github.com/soCzech/TransNetV2/tree/master/inference-pytorch)
+* [`Rikorose/deepfilternet`](https://github.com/Rikorose/DeepFilterNet)
+* [`ysharma3501/LavaSR`](https://github.com/ysharma3501/LavaSR)
+* [`langtech-bsc/vocos`](https://github.com/langtech-bsc/vocos)
+* [`kijai/ComfyUI-segment-anything-2`](https://github.com/kijai/ComfyUI-segment-anything-2)
