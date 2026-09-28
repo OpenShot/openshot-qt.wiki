@@ -238,6 +238,9 @@ git push launchpad
 - [ ] 12.1 - Update libopenshot-audio debian packaging and [verify build succeeds](https://code.launchpad.net/~openshot.code/+recipe/libopenshot-audio-daily)
 - [ ] 12.2 - Update libopenshot debian packaging and [verify build succeeds](https://code.launchpad.net/~openshot.code/+recipe/libopenshot-daily)
 - [ ] 12.3 - Update openshot-qt debian packaging and [verify build succeeds](https://code.launchpad.net/~openshot.code/+recipe/openshot-qt-daily)
+- [ ] 12.3.1 - Request builds for Snaps
+  - https://launchpad.net/~openshot.code/openshot/+snap/openshot-qt-snap-daily
+  - https://launchpad.net/~openshot.code/openshot/+snap/openshot-qt-snap-stable
 - [ ] 12.4 - Verify packages appear in [daily PPA](https://code.launchpad.net/~openshot.developers/+archive/ubuntu/libopenshot-daily/+packages)
 
 ## 13. Update Stable PPA
